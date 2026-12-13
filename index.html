@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eef1f5">
+<script>(function(){var t;try{t=localStorage.getItem('toeic-theme')}catch(e){}if(t!=='light'&&t!=='dark')t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#0d1218':'#eef1f5';})();</script>
+<title>STUDY4 Offline – Luyện nghe chép chính tả</title>
+<style>
+:root{color-scheme:light;--bg:#eef1f5;--surface:#fff;--surface2:#f5f7fa;--line:#d9dfe7;--ink:#16202b;--muted:#586878;--accent:#3446c9;--accent-ink:#fff;--accent-soft:#e7ebfd;--ok:#14764a;--ok-soft:#e1f4e9;--bad:#b42318;--bad-soft:#fde9e7;--warn:#8f5400;--warn-soft:#fcf0d6;--rule:#dfe5ec;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d1218;--surface:#151c25;--surface2:#1b2430;--line:#2a3544;--ink:#e7ecf2;--muted:#93a1b2;--accent:#93a3ff;--accent-ink:#0d1218;--accent-soft:#232c52;--ok:#5ed19a;--ok-soft:#133020;--bad:#ff8f85;--bad-soft:#3b1b19;--warn:#f0b34a;--warn-soft:#352610;--rule:#26313f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);display:flex;height:100vh;height:100dvh;overflow:hidden;line-height:1.45}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hint{color:var(--muted);font-size:13px}
+/* thanh trên (chỉ điện thoại) */
+#topbar{display:none}
+/* sidebar */
+#side{width:312px;min-width:312px;background:var(--surface);border-right:1px solid var(--line);overflow-y:auto;padding:16px 14px 24px;display:flex;flex-direction:column;gap:12px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:17px;font-weight:700;letter-spacing:-.01em;margin:0}
+.sel{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font-size:14px}
+.sub{font-size:12.5px;color:var(--muted);margin:-4px 0 0}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button{background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px}
+.filters button:hover{border-color:var(--accent)}
+.filters button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.prog{display:flex;flex-direction:column;gap:6px}
+.progress{font-size:13px;color:var(--muted)}
+.bar{height:6px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.sync{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--muted);padding:6px 0;border-top:1px solid var(--line)}
+.sync button{background:none;border:0;color:var(--accent);padding:2px 0;font-size:12.5px;text-decoration:underline;text-underline-offset:3px}
+.plist{display:flex;flex-direction:column;gap:6px}
+.plist button{display:flex;align-items:center;gap:6px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 10px;font-size:13.5px;transition:background .15s,border-color .15s}
+.plist button:hover{background:var(--surface2)}
+.plist button.on{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.plist button.done::after{content:"✓";margin-left:auto;color:var(--ok);font-weight:700}
+.badge{flex:none;font-size:11.5px;font-weight:700;background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:1px 7px;margin-right:2px}
+.on .badge{background:var(--accent);color:var(--accent-ink)}
+.themeBtn{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink)}
+.themeBtn:hover{border-color:var(--accent)}
+.themeBtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.themeBtn .sun{display:none}
+:root[data-theme=dark] .themeBtn .sun{display:block}
+:root[data-theme=dark] .themeBtn .moon{display:none}
+/* khu vực chính */
+#main{flex:1;min-width:0;overflow-y:auto;padding:24px clamp(12px,4vw,40px) 48px}
+#main>*{max-width:880px;margin-left:auto;margin-right:auto}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.card.fatal{border-left:4px solid var(--bad)}
+#pTitle{font-weight:700;font-size:18px;letter-spacing:-.01em}
+audio{width:100%;margin:10px 0 4px;height:44px}
+.sentlist{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.sentlist button{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sentlist button:hover{border-color:var(--accent)}
+.sentlist button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.sentlist button.ok:not(.on){border-color:var(--ok);color:var(--ok);background:var(--ok-soft)}
+.sentlist button.ok::after{content:" ✓"}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.row button,.row select{background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:14px;transition:background .15s,border-color .15s}
+.row button:hover,.row select:hover{border-color:var(--accent)}
+.row label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.row input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent)}
+[data-sp]{padding:6px 12px!important;border-radius:999px!important;font-size:13px!important}
+[data-sp].onx{background:var(--accent)!important;border-color:var(--accent)!important;color:var(--accent-ink)!important;font-weight:600}
+#btnCheck{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+#btnCheck:hover{filter:brightness(1.08)}
+#btnRepeat{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:600}
+#btnHint{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
+#btnDone{background:var(--ok-soft);border-color:transparent;color:var(--ok);font-weight:600;margin-left:auto}
+/* khung điền từ: điểm nhấn của giao diện */
+.dsub{font-family:var(--serif);font-size:clamp(19px,2.4vw,23px);line-height:2.6;background-color:var(--surface2);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(2.6em - 1px),var(--rule) calc(2.6em - 1px),var(--rule) 2.6em);background-origin:content-box;background-repeat:no-repeat;border:1px solid var(--line);border-radius:12px;padding:12px 20px 16px;margin:12px 0}
+input.din{font-family:var(--serif);font-size:.92em;color:var(--ink);text-align:center;height:1.5em;min-width:3em;margin:0 3px;padding:0 6px;border:0;border-bottom:2px solid var(--accent);border-radius:6px 6px 0 0;background:var(--accent-soft);vertical-align:baseline}
+input.din:focus{outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 35%,transparent)}
+input.din.correct{border-bottom-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+input.din.wrong{border-bottom-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.timer-wrap{display:none;background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:9px 12px;margin:10px 0;font-size:14px}
+.support{background:var(--accent-soft);border-radius:10px;padding:9px 12px;margin:10px 0;font-size:13.5px}
+.guide{border-top:1px solid var(--line);margin-top:14px;padding-top:10px;font-size:12.5px;color:var(--muted)}
+.guide .hint{margin-top:4px}
+.kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;font-size:12px;color:var(--ink)}
+.card>b{font-size:15px}
+table.t{width:100%;font-size:14px;border-collapse:collapse}
+table.t td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
+table.t tr:last-child td{border-bottom:0}
+td.tm{white-space:nowrap;color:var(--accent);font-variant-numeric:tabular-nums;font-size:13px}
+button.mini{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:13px}
+button.mini:hover{border-color:var(--accent);color:var(--accent)}
+#transcript{margin-top:8px}
+#auSrc{display:none}
+/* điện thoại */
+@media (max-width:800px){
+  body{flex-direction:column}
+  #topbar{display:flex;align-items:center;gap:10px;background:var(--surface);border-bottom:1px solid var(--line);padding:8px 12px;padding-top:calc(8px + env(safe-area-inset-top));flex:none}
+  #topbar .menuBtn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:9px 14px;font-size:14px;font-weight:600}
+  #topbar span{flex:1;min-width:0;font-size:13.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #side{display:none;width:100%;min-width:0;flex:1;border-right:0}
+  body.menu #side{display:flex}
+  body.menu #main{display:none}
+  #side .brand .themeBtn{display:none}
+  #main{padding:12px 12px calc(32px + env(safe-area-inset-bottom))}
+  .card{padding:14px;border-radius:12px}
+  .sentlist{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+  .sentlist button{flex:none;max-width:70vw}
+  .row button,.row select{min-height:44px}
+  .row:has(#btnCheck){display:grid;grid-template-columns:repeat(3,1fr)}
+  .row:has(#btnCheck) #btnCheck{grid-column:1/-1;order:-1}
+  .row:has(#btnCheck) button{padding-left:6px;padding-right:6px}
+  #btnDone{margin-left:0;flex:1 1 100%}
+  .dsub{line-height:2.4;padding:8px 14px 14px;font-size:20px}
+  .guide{display:none}
+  .plist button{padding:12px 10px}
+  .filters button{padding:8px 14px}
+  table.t{display:block;overflow-x:auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<div id="topbar"><button id="btnMenu" class="menuBtn" type="button">Danh sách bài</button><span id="topTitle"></span><button class="themeBtn" type="button" title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện sáng hoặc tối"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
+<div id="side">
+<div class="brand"><h1>STUDY4 Offline</h1><button class="themeBtn" type="button" title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện sáng hoặc tối"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
+<select id="testSel" class="sel" aria-label="Chọn đề"></select>
+<div class="sub" id="testInfo">Đang tải dữ liệu…</div>
+<div class="filters" id="filters"></div>
+<div class="prog"><div class="progress" id="sideProgress"></div><div class="bar"><i id="barFill"></i></div></div>
+<div class="sync" id="syncBox"><span id="syncStat">Chưa bật đồng bộ</span><button id="btnSync" type="button">Cài đặt</button></div>
+<div class="plist" id="plist"></div>
+</div>
+<div id="main">
+<div class="card">
+<div id="pTitle"></div>
+<div class="hint" id="pMeta"></div>
+<div class="row">
+<span class="hint">Tốc độ:</span>
+<button data-sp="0.5">0.5x</button><button data-sp="0.75">0.75x</button><button data-sp="1" class="onx">1x</button><button data-sp="1.25">1.25x</button>
+<label class="hint"><input type="checkbox" id="autoreplay"> <span title="Như web gốc: sau khi dừng hết đoạn 2s sẽ tự phát lại câu">Tự động phát lại câu</span></label>
+<label class="hint"><input type="checkbox" id="trCk"> transcript EN+VI</label>
+</div>
+<audio id="au" controls preload="auto"></audio>
+<div class="hint" id="auSrc"></div>
+<div class="sentlist" id="sentlist"></div>
+</div>
+<div class="card">
+<div class="row">
+<span class="hint">Chọn chế độ:</span>
+<select id="modeSel">
+<option value="word|NORMAL" selected>Điền từ (trung bình)</option>
+<option value="word|HARD">Điền từ (khó)</option>
+<option value="sentence|NORMAL">Chép cả câu</option>
+</select>
+</div>
+<div id="support"></div>
+<div class="dsub" id="dsub"></div>
+<div class="timer-wrap" id="timerWrap">Chuyển câu tiếp theo sau: <span id="timer">00:02</span></div>
+<div class="row">
+<button id="btnPrev" class="ghost">Câu trước</button>
+<button id="btnRepeat">Nghe lại</button>
+<button id="btnCheck">Kiểm tra</button>
+<button id="btnNext" class="ghost">Câu sau</button>
+</div>
+<div class="row">
+<button id="btnClear" class="ghost">Xoá hết</button>
+<button id="btnAns" class="ghost">Xem đáp án</button>
+<button id="btnHint" class="warn">Gợi ý 1 từ</button>
+<button id="btnDone" class="warn">Done câu này</button>
+</div>
+<div class="guide">
+<div>Phím tắt (như web gốc): <span class="kbd">space</span>/<span class="kbd">tab</span> sang ô trống tiếp theo · <span class="kbd">enter</span> kiểm tra / tự chuyển câu khi đúng hết · <span class="kbd">del</span>/<span class="kbd">backspace</span> (ô đang trống) về ô trước · <span class="kbd">\</span> phát lại câu · <span class="kbd">shift</span>+<span class="kbd">←</span>/<span class="kbd">→</span> chuyển câu.</div>
+<div class="hint">Đúng hết → audio dừng, hiện đếm ngược 2s rồi tự sang câu tiếp (hệt STUDY4). Hết 1 đoạn audio tự dừng, không chạy lấn sang đoạn sau.</div>
+</div>
+</div>
+<div class="card"><b>Transcript EN+VI</b> <span class="hint">(bật/tắt ở trên)</span><div id="transcript"></div></div>
+<div class="card"><b>Danh sách bài tập</b><div id="exlist"></div></div>
+</div>
+<script>
+let DATA = [];
+let BASE = "";
+let DONE_KEY = "toeic-offline-done";
+const STOPW = ["er", "err", "errr", "including", "yeah", "yea", "ya", "umm", "ha", "hahah", "haha", "ahha", "ah", "oh", "ohm", "um", "hmm", "mm", "oh", "0o", "0s", "3a", "3b", "3d", "6b", "6o", "a", "a1", "a2", "a3", "a4", "ab", "able", "about", "above", "abst", "ac", "accordance", "according", "accordingly", "across", "act", "actually", "ad", "added", "adj", "ae", "af", "affected", "affecting", "affects", "after", "afterwards", "ag", "again", "against", "ah", "ain", "ain't", "aj", "al", "all", "allow", "allows", "almost", "alone", "along", "already", "also", "although", "always", "am", "among", "amongst", "amoungst", "amount", "an", "and", "announce", "another", "any", "anybody", "anyhow", "anymore", "anyone", "anything", "anyway", "anyways", "anywhere", "ao", "ap", "apart", "apparently", "appear", "appreciate", "appropriate", "approximately", "ar", "are", "aren", "arent", "aren't", "arise", "around", "as", "a's", "aside", "ask", "asking", "associated", "at", "au", "auth", "av", "available", "aw", "away", "awfully", "ax", "ay", "az", "b", "b1", "b2", "b3", "ba", "back", "bc", "bd", "be", "became", "because", "become", "becomes", "becoming", "been", "before", "beforehand", "begin", "beginning", "beginnings", "begins", "behind", "being", "believe", "below", "beside", "besides", "best", "better", "between", "beyond", "bi", "bill", "biol", "bj", "bk", "bl", "bn", "both", "bottom", "bp", "br", "brief", "briefly", "bs", "bt", "bu", "but", "bx", "by", "c", "c1", "c2", "c3", "ca", "call", "came", "can", "cannot", "cant", "can't", "cause", "causes", "cc", "cd", "ce", "certain", "certainly", "cf", "cg", "ch", "changes", "ci", "cit", "cj", "cl", "clearly", "cm", "c'mon", "cn", "co", "com", "come", "comes", "con", "concerning", "consequently", "consider", "considering", "contain", "containing", "contains", "corresponding", "could", "couldn", "couldnt", "couldn't", "course", "cp", "cq", "cr", "cry", "cs", "c's", "ct", "cu", "currently", "cv", "cx", "cy", "cz", "d", "d2", "da", "date", "dc", "dd", "de", "definitely", "describe", "described", "despite", "detail", "df", "di", "did", "didn", "didn't", "different", "dj", "dk", "dl", "do", "does", "doesn", "doesn't", "doing", "don", "done", "don't", "down", "downwards", "dp", "dr", "ds", "dt", "du", "due", "during", "dx", "dy", "e", "e2", "e3", "ea", "each", "ec", "ed", "edu", "ee", "ef", "effect", "eg", "ei", "eight", "eighty", "either", "ej", "el", "eleven", "else", "elsewhere", "em", "empty", "en", "end", "ending", "enough", "entirely", "eo", "ep", "eq", "er", "es", "especially", "est", "et", "et-al", "etc", "eu", "ev", "even", "ever", "every", "everybody", "everyone", "everything", "everywhere", "ex", "exactly", "example", "except", "ey", "f", "f2", "fa", "far", "fc", "few", "ff", "fi", "fifteen", "fifth", "fify", "fill", "find", "fire", "first", "five", "fix", "fj", "fl", "fn", "fo", "followed", "following", "follows", "for", "former", "formerly", "forth", "forty", "found", "four", "fr", "from", "front", "fs", "ft", "fu", "full", "further", "furthermore", "fy", "g", "ga", "gave", "ge", "get", "gets", "getting", "gi", "give", "given", "gives", "giving", "gj", "gl", "go", "goes", "going", "gone", "got", "gotten", "gr", "greetings", "gs", "gy", "h", "h2", "h3", "had", "hadn", "hadn't", "happens", "hardly", "has", "hasn", "hasnt", "hasn't", "have", "haven", "haven't", "having", "he", "hed", "he'd", "he'll", "hello", "help", "hence", "her", "here", "hereafter", "hereby", "herein", "heres", "here's", "hereupon", "hers", "herself", "hes", "he's", "hh", "hi", "hid", "him", "himself", "his", "hither", "hj", "ho", "home", "hopefully", "how", "howbeit", "however", "how's", "hr", "hs", "http", "hu", "hundred", "hy", "i", "i2", "i3", "i4", "i6", "i7", "i8", "ia", "ib", "ibid", "ic", "id", "i'd", "ie", "if", "ig", "ignored", "ih", "ii", "ij", "il", "i'll", "im", "i'm", "immediate", "immediately", "importance", "important", "in", "inasmuch", "inc", "indeed", "index", "indicate", "indicated", "indicates", "information", "inner", "insofar", "instead", "interest", "into", "invention", "inward", "io", "ip", "iq", "ir", "is", "isn", "isn't", "it", "itd", "it'd", "it'll", "its", "it's", "itself", "iv", "i've", "ix", "iy", "iz", "j", "jj", "jr", "js", "jt", "ju", "just", "k", "ke", "keep", "keeps", "kept", "kg", "kj", "km", "know", "known", "knows", "ko", "l", "l2", "la", "largely", "last", "lately", "later", "latter", "latterly", "lb", "lc", "le", "least", "les", "less", "lest", "let", "lets", "let's", "lf", "like", "liked", "likely", "line", "little", "lj", "ll", "ll", "ln", "lo", "look", "looking", "looks", "los", "lr", "ls", "lt", "ltd", "m", "m2", "ma", "made", "mainly", "make", "makes", "many", "may", "maybe", "me", "mean", "means", "meantime", "meanwhile", "merely", "mg", "might", "mightn", "mightn't", "mill", "million", "mine", "miss", "ml", "mn", "mo", "more", "moreover", "most", "mostly", "move", "mr", "mrs", "ms", "mt", "mu", "much", "mug", "must", "mustn", "mustn't", "my", "myself", "n", "n2", "na", "name", "namely", "nay", "nc", "nd", "ne", "near", "nearly", "necessarily", "necessary", "need", "needn", "needn't", "needs", "neither", "never", "nevertheless", "new", "next", "ng", "ni", "nine", "ninety", "nj", "nl", "nn", "no", "nobody", "non", "none", "nonetheless", "noone", "nor", "normally", "nos", "not", "noted", "nothing", "novel", "now", "nowhere", "nr", "ns", "nt", "ny", "o", "oa", "ob", "obtain", "obtained", "obviously", "oc", "od", "of", "off", "often", "og", "oh", "oi", "oj", "ok", "okay", "ol", "old", "om", "omitted", "on", "once", "one", "ones", "only", "onto", "oo", "op", "oq", "or", "ord", "os", "ot", "other", "others", "otherwise", "ou", "ought", "our", "ours", "ourselves", "out", "outside", "over", "overall", "ow", "owing", "own", "ox", "oz", "p", "p1", "p2", "p3", "page", "pagecount", "pages", "par", "part", "particular", "particularly", "pas", "past", "pc", "pd", "pe", "per", "perhaps", "pf", "ph", "pi", "pj", "pk", "pl", "placed", "please", "plus", "pm", "pn", "po", "poorly", "possible", "possibly", "potentially", "pp", "pq", "pr", "predominantly", "present", "presumably", "previously", "primarily", "probably", "promptly", "proud", "provides", "ps", "pt", "pu", "put", "py", "q", "qj", "qu", "que", "quickly", "quite", "qv", "r", "r2", "ra", "ran", "rather", "rc", "rd", "re", "readily", "really", "reasonably", "recent", "recently", "ref", "refs", "regarding", "regardless", "regards", "related", "relatively", "research", "research-articl", "respectively", "resulted", "resulting", "results", "rf", "rh", "ri", "right", "rj", "rl", "rm", "rn", "ro", "rq", "rr", "rs", "rt", "ru", "run", "rv", "ry", "s", "s2", "sa", "said", "same", "saw", "say", "saying", "says", "sc", "sd", "se", "sec", "second", "secondly", "section", "see", "seeing", "seem", "seemed", "seeming", "seems", "seen", "self", "selves", "sensible", "sent", "serious", "seriously", "seven", "several", "sf", "shall", "shan", "shan't", "she", "shed", "she'd", "she'll", "shes", "she's", "should", "shouldn", "shouldn't", "should've", "show", "showed", "shown", "showns", "shows", "si", "side", "significant", "significantly", "similar", "similarly", "since", "sincere", "six", "sixty", "sj", "sl", "slightly", "sm", "sn", "so", "some", "somebody", "somehow", "someone", "somethan", "something", "sometime", "sometimes", "somewhat", "somewhere", "soon", "sorry", "sp", "specifically", "specified", "specify", "specifying", "sq", "sr", "ss", "st", "still", "stop", "strongly", "sub", "substantially", "successfully", "such", "sufficiently", "suggest", "sup", "sure", "sy", "system", "sz", "t", "t1", "t2", "t3", "take", "taken", "taking", "tb", "tc", "td", "te", "tell", "ten", "tends", "tf", "th", "than", "thank", "thanks", "thanx", "that", "that'll", "thats", "that's", "that've", "the", "their", "theirs", "them", "themselves", "then", "thence", "there", "thereafter", "thereby", "thered", "therefore", "therein", "there'll", "thereof", "therere", "theres", "there's", "thereto", "thereupon", "there've", "these", "they", "theyd", "they'd", "they'll", "theyre", "they're", "they've", "thickv", "thin", "think", "third", "this", "thorough", "thoroughly", "those", "thou", "though", "thoughh", "thousand", "three", "throug", "through", "throughout", "thru", "thus", "ti", "til", "tip", "tj", "tl", "tm", "tn", "to", "together", "too", "took", "top", "toward", "towards", "tp", "tq", "tr", "tried", "tries", "truly", "try", "trying", "ts", "t's", "tt", "tv", "twelve", "twenty", "twice", "two", "tx", "u", "u201d", "ue", "ui", "uj", "uk", "um", "un", "under", "unfortunately", "unless", "unlike", "unlikely", "until", "unto", "uo", "up", "upon", "ups", "ur", "us", "use", "used", "useful", "usefully", "usefulness", "uses", "using", "usually", "ut", "v", "va", "value", "various", "vd", "ve", "ve", "very", "via", "viz", "vj", "vo", "vol", "vols", "volumtype", "vq", "vs", "vt", "vu", "w", "wa", "want", "wants", "was", "wasn", "wasnt", "wasn't", "way", "we", "wed", "we'd", "welcome", "well", "we'll", "well-b", "went", "were", "we're", "weren", "werent", "weren't", "we've", "what", "whatever", "what'll", "whats", "what's", "when", "whence", "whenever", "when's", "where", "whereafter", "whereas", "whereby", "wherein", "wheres", "where's", "whereupon", "wherever", "whether", "which", "while", "whim", "whither", "who", "whod", "whoever", "whole", "who'll", "whom", "whomever", "whos", "who's", "whose", "why", "why's", "wi", "widely", "will", "willing", "wish", "with", "within", "without", "wo", "won", "wonder", "wont", "won't", "words", "world", "would", "wouldn", "wouldnt", "wouldn't", "www", "x", "x1", "x2", "x3", "xf", "xi", "xj", "xk", "xl", "xn", "xo", "xs", "xt", "xv", "xx", "y", "y2", "yes", "yet", "yj", "yl", "you", "youd", "you'd", "you'll", "your", "youre", "you're", "yours", "yourself", "yourselves", "you've", "yr", "ys", "yt", "z", "zero", "zi", "zz"];
+/* ---- clone logic dictation của STUDY4 (siteproblem.js / module ListenPassages) ---- */
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const STOPRE = new RegExp("\\b(" + STOPW.join("|") + ")\\b", "gi");
+const CAPRE = /\b([A-Z][a-z]+)\b/g;
+const NUMRE = /\d{1,3}(?:,\d{3})*(?:\.\d+)?|\.\d+/g;
+const RATIO = { NORMAL: [.8, .9], HARD: [.9, 1] };
+function norm(s){ return (s||"").trim().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"").replace(/\s\s+/g," ").toLowerCase().trim(); }
+function stripNums(s, nums){
+  if(!nums || !nums.length) return s || "";
+  const pats = nums.map(escRe).sort((a,b)=>b.length-a.length);
+  if(!pats.length) return s;
+  return s.replace(new RegExp("\\b(?:" + pats.join("|") + ")\\b","g"),"").replace(/\s+/g," ").trim();
+}
+function rnd(a,b){ return Math.floor(Math.random()*(b-a+1)+a); }
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function splitText(text){
+  const m=text.match(/^(\S+\s+)([\s\S]*?)(\s+\S+)$/);
+  return m ? {head:m[1], core:m[2], tail:m[3]} : null;
+}
+function sentenceWords(text){
+  const nums = text.match(NUMRE) || [];
+  const h = stripNums(text, nums);
+  return h.replace(/[^\w\s]|_/g," ").replace(/\s+/g," ").trim().split(" ").filter(Boolean).concat(nums);
+}
+/* trả về {head, core, tail, hid}: từ đầu + từ cuối (head/tail) luôn hiện, chỉ chọn từ ẩn trong core */
+function pickHidden(text, mode, level){
+  if(mode === "sentence") return {head:"", core:text, tail:"", hid:sentenceWords(text)};
+  const sp = splitText(text);
+  if(sp){
+    const nums = sp.core.match(NUMRE) || [];
+    const h = stripNums(sp.core, nums);
+    const arr = h.replace(STOPRE,"").replace(CAPRE,"").replace(/[^\w\s]|_/g," ").replace(/\s+/g," ").trim().split(" ").filter(w=>w && w.length>1 || /\d/.test(w));
+    const all = arr.concat(nums);
+    if(all.length){
+      const r = RATIO[level] || RATIO.NORMAL;
+      const n = Math.min(all.length, Math.max(1, rnd(Math.round(all.length*r[0]), Math.round(all.length*r[1]))));
+      return {head:sp.head, core:sp.core, tail:sp.tail, hid:shuffle(all.slice()).slice(0, n)};
+    }
+  }
+  /* câu quá ngắn / không còn từ nào để ẩn -> chép cả câu để vẫn luyện được */
+  return {head:"", core:text, tail:"", hid:sentenceWords(text)};
+}
+const Ae = ms => Math.max(0, (parseFloat(ms) - 500) / 1000); // bắt đầu sớm hơn timestamp 500ms, như web gốc
+const escH = s => (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const escA = s => (s||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+/* ---- state ---- */
+const S = { filter:0, pi:0, si:0, mode:'word', level:'NORMAL', done:{} };
+function loadDone(){ S.done={}; try{ Object.assign(S.done, JSON.parse(localStorage.getItem(DONE_KEY)||'{}')); }catch(e){} }
+let Dflag = true;      // true = được phép nhảy active theo audio (sau khi user điều hướng/seek)
+let timerId = null, replayTO = null;
+const $ = id => document.getElementById(id);
+const au = $('au');
+const filtered = () => DATA.map((d,i)=>({...d, gi:i})).filter(d=>!S.filter||d.part===S.filter);
+const cur = () => { const f=filtered(); return f[Math.min(S.pi, f.length-1)]; };
+const fmt = ms => { const s=ms/1000, m=Math.floor(s/60); return m+':'+(s%60).toFixed(1).padStart(4,'0'); };
+function saveDone(){ try{ localStorage.setItem(DONE_KEY, JSON.stringify(S.done)); }catch(e){} sideProgress(); renderSentList(); try{renderEx();}catch(e){} syncSchedule(); }
+function cancelTimer(){ if(timerId){ clearInterval(timerId); timerId=null; } $('timerWrap').style.display='none'; }
+function cancelReplay(){ if(replayTO){ clearTimeout(replayTO); replayTO=null; } }
+/* ---- sidebar ---- */
+function sideProgress(){
+  const n = Object.keys(S.done).filter(k=>S.done[k]).length;
+  const total = DATA.reduce((a,d)=>a+d.items.length,0);
+  $('sideProgress').textContent = `Đã done ${n}/${total} câu · ${DATA.length} bài`; $('barFill').style.width = (total?Math.round(100*n/total):0)+'%';
+}
+function renderFilters(){
+  const f=$('filters'); f.innerHTML='';
+  [['All',0],['Part 1',1],['Part 2',2],['Part 3',3],['Part 4',4]].forEach(([t,v])=>{
+    const b=document.createElement('button'); b.textContent=t; if(S.filter===v) b.classList.add('on');
+    b.onclick=()=>{ S.filter=v; S.pi=0; S.si=0; cancelTimer(); cancelReplay(); renderAll(); }; f.appendChild(b);
+  });
+}
+function renderPlist(){
+  const p=$('plist'); p.innerHTML=''; const f=filtered();
+  f.forEach((d,k)=>{
+    const b=document.createElement('button');
+    const dn=d.items.filter((_,j)=>S.done[d.pid+':'+j]).length;
+    b.innerHTML=`<span class="badge">P${d.part}</span>${escH(d.title.replace(/^.*? - (?=Part)/,''))} <span class="hint">(${dn}/${d.items.length})</span>`;
+    if(k===S.pi) b.classList.add('on'); if(dn===d.items.length) b.classList.add('done');
+    b.onclick=()=>{ S.pi=k; S.si=0; cancelTimer(); cancelReplay(); renderAll(); }; p.appendChild(b);
+  });
+}
+/* ---- audio / câu ---- */
+function setAudio(d){
+  au.src = BASE + 'audios/' + d.file;
+  au.onerror = () => { if(!au.src.startsWith('http')) au.src = d.audio; };
+  $('auSrc').textContent = '🎵 ưu tiên local audios/' + d.file + ' · fallback URL gốc';
+}
+function starts(d){ return d.items.map(s=>Ae(s.time)); }
+function renderSentList(){
+  const d=cur(), box=$('sentlist'); box.innerHTML='';
+  d.items.forEach((s,j)=>{
+    const b=document.createElement('button');
+    const short=s.en.length>42 ? s.en.slice(0,42)+'…' : s.en;
+    b.textContent=$('trCk').checked ? `${j+1}. ${short}` : `Câu ${j+1}`; b.title=fmt(s.time);
+    if(j===S.si) b.classList.add('on'); if(S.done[d.pid+':'+j]) b.classList.add('ok');
+    if($('trCk').checked) b.title=fmt(s.time)+' · '+s.en;
+    b.onclick=()=>{ goSentence(j, true); };
+    box.appendChild(b);
+  });
+}
+function goSentence(j, autoplay){
+  const d=cur();
+  cancelTimer(); cancelReplay();
+  S.si=Math.max(0, Math.min(j, d.items.length-1));
+  Dflag = true;
+  renderWork(); renderSentList();
+  if(autoplay){ const st=starts(d); try{ au.currentTime = st[S.si]; }catch(e){} au.play().catch(()=>{}); }
+}
+function goProblem(gi, si){
+  const f=filtered(); let k=f.findIndex(x=>x.gi===gi);
+  if(k<0){ S.filter=0; renderFilters(); k=gi; }
+  S.pi=Math.max(0,k); S.si=si||0; cancelTimer(); cancelReplay(); renderAll();
+  const d=cur(); Dflag=true; const st=starts(d);
+  try{ au.currentTime=st[S.si]; }catch(e){} au.play().catch(()=>{});
+}
+function nextSentence(auto){
+  const d=cur();
+  if(S.si < d.items.length-1){ goSentence(S.si+1, true); }
+  else {
+    const f=filtered();
+    if(S.pi < f.length-1){ S.pi++; S.si=0; cancelTimer(); cancelReplay(); renderAll(); Dflag=true; const nd=cur(); try{ au.currentTime=starts(nd)[0]; }catch(e){} au.play().catch(()=>{}); }
+    else { au.pause(); }
+  }
+  renderPlist();
+}
+function prevSentence(){
+  if(S.si>0) goSentence(S.si-1, true);
+  else if(S.pi>0){ S.pi--; const d=cur(); S.si=d.items.length-1; cancelTimer(); cancelReplay(); renderAll(); Dflag=true; try{ au.currentTime=starts(d)[S.si]; }catch(e){} au.play().catch(()=>{}); }
+}
+/* ---- render dictation (Le) ---- */
+function renderWork(){
+  const d=cur(), s=d.items[S.si]; if(!s) return;
+  $('pTitle').textContent=`Part ${d.part} · ${d.title}`;
+  $('pMeta').textContent=`Bài ${S.pi+1}/${filtered().length} · Câu gốc ${S.si+1}/${d.items.length} · ${fmt(s.time)}`;
+  $('support').innerHTML='';
+  const box=$('dsub');
+  const pk=pickHidden(s.en, S.mode, S.level), hid=pk.hid;
+  if(!hid.length){ box.innerHTML='<b>'+escH(s.en)+'</b>'; Dflag=true; return; }
+  let y=pk.core;
+  hid.forEach(w=>{ if(w&&w.trim().length) y=y.replace(new RegExp("\\b"+escRe(w)+"\\b"), "1npu4"+w+"bl4n5"); });
+  hid.forEach(w=>{ if(w&&w.trim().length) y=y.replace(new RegExp("\\b1npu4"+escRe(w)+"bl4n5\\b"),
+    '<input class="din" data-answer="'+escA(w)+'" size="'+Math.max(4,Math.min(14,w.length))+'" spellcheck="false" autocomplete="off" type="text" enterkeyhint="done"/>'); });
+  box.innerHTML=escH(pk.head)+y+escH(pk.tail);
+  bindInputs();
+  const f=box.querySelector('.din'); if(f && !matchMedia('(pointer:coarse)').matches) f.focus();
+  renderTranscript(d);
+}
+function bindInputs(){
+  document.querySelectorAll('#dsub .din').forEach(inp=>{
+    inp.addEventListener('keydown', e=>{
+      const k=e.keyCode||e.charCode;
+      if(k===13){ e.preventDefault(); e.stopPropagation(); check(); return false; }
+      if(k===32 || e.key===' '){ e.preventDefault(); const n=inp.nextElementSibling; let t=inp.nextSibling; while(t && !(t.classList&&t.classList.contains('din'))) t=t.nextSibling; const nx=[...document.querySelectorAll('#dsub .din')].find((x,i,arr)=>arr.indexOf(inp)<i); if(nx) nx.focus(); return false; }
+      if((k===8||k===46) && !inp.value){
+        const all=[...document.querySelectorAll('#dsub .din')]; const i=all.indexOf(inp);
+        if(i>0){ e.preventDefault(); all[i-1].focus(); return false; }
+      }
+      if(e.key==='\\'){ e.preventDefault(); repeatSentence(); return false; }
+    });
+    inp.addEventListener('input', ()=>{ cancelTimer(); });
+  });
+}
+/* ---- kiểm tra (giống web gốc) + tự chuyển sau 2s ---- */
+function check(){
+  const inps=[...document.querySelectorAll('#dsub .din')];
+  inps.forEach(i=>i.classList.remove('correct','wrong'));
+  let ok=0;
+  inps.forEach(i=>{
+    if(!i.value) return;
+    const good = norm(i.value)===norm(i.dataset.answer);
+    i.classList.add(good?'correct':'wrong');
+    if(good) ok++;
+  });
+  const d=cur();
+  if(inps.length && ok===inps.length){
+    au.pause();
+    S.done[d.pid+':'+S.si]=1; saveDone();
+    startAutoNext();
+  } else cancelTimer();
+}
+function startAutoNext(){
+  cancelTimer();
+  let left=2;
+  $('timerWrap').style.display='block';
+  $('timer').textContent='00:0'+left;
+  timerId=setInterval(()=>{
+    left--;
+    if(left<=0){ cancelTimer(); nextSentence(true); }
+    else $('timer').textContent='00:0'+left;
+  },1000);
+}
+function repeatSentence(){
+  const d=cur(); cancelTimer(); cancelReplay(); au.pause();
+  Dflag=true;
+  try{ au.currentTime=starts(d)[S.si]; }catch(e){}
+  au.play().catch(()=>{});
+}
+/* ---- timeupdate: tự dừng hết đoạn (giống Ye của web gốc) ---- */
+au.addEventListener('timeupdate', ()=>{
+  const d=cur(); if(!d||!d.items.length) return;
+  const st=starts(d), t=au.currentTime;
+  if(t < st[0]) return;
+  let seg=0;
+  for(let i=0;i<st.length;i++){ if(st[i] <= t) seg=i; }
+  if(seg===S.si){ Dflag=false; return; }
+  if(seg!==S.si){
+    if(Dflag){ return; } /* đang chờ seek tới câu đích -> bỏ qua */
+    else {
+      if(au.paused) return;
+      au.pause(); /* chỉ dừng audio — KHÔNG render lại ô điền để giữ nguyên chữ đã gõ */
+      if($('autoreplay').checked){
+        cancelReplay();
+        replayTO=setTimeout(()=>{ if(au.paused) repeatSentence(); }, 2000);
+      }
+    }
+  }
+});
+au.addEventListener('seeked', ()=>{
+  const d=cur(); if(!d) return;
+  const st=starts(d), t=au.currentTime;
+  let seg=0;
+  for(let i=0;i<st.length;i++){ if(st[i] <= t) seg=i; }
+  if(seg!==S.si){ S.si=seg; Dflag=false; cancelTimer(); renderWork(); renderSentList(); }
+});
+au.addEventListener('play', ()=>{
+  const d=cur(); if(!d) return;
+  const st=starts(d), t=au.currentTime;
+  let seg=0;
+  for(let i=0;i<st.length;i++){ if(st[i] <= t) seg=i; }
+  if(seg!==S.si){ S.si=seg; Dflag=false; cancelTimer(); renderWork(); renderSentList(); }
+});
+/* ---- transcript / exlist ---- */
+function renderTranscript(d){
+  const show=$('trCk').checked;
+  $('transcript').innerHTML = show
+    ? `<table class="t">${d.items.map((s,j)=>`<tr><td class="tm">[${fmt(s.time)}]</td><td><b>${escH(s.en)}</b><br><span class="hint">${escH(s.vi||'')}</span></td><td><button class="mini" data-j="${j}" aria-label="Phát câu ${j+1}">Phát</button></td></tr>`).join('')}</table>`
+    : '<span class="hint">Đang ẩn transcript.</span>';
+  $('transcript').querySelectorAll('button').forEach(b=>b.onclick=()=>goSentence(+b.dataset.j, true));
+}
+function renderEx(){
+  $('exlist').innerHTML=`<table class="t">${DATA.map((d,gi)=>{ const dn=d.items.filter((_,j)=>S.done[d.pid+':'+j]).length;
+    return `<tr><td><span class="badge">P${d.part}</span>${escH(d.title.replace(/^.*? - (?=Part)/,''))}</td><td>${dn}/${d.items.length}</td><td><button class="mini" data-g="${gi}">Mở</button></td></tr>`; }).join('')}</table>`;
+  $('exlist').querySelectorAll('button').forEach(b=>b.onclick=()=>{ goProblem(+b.dataset.g, 0); window.scrollTo(0,0); });
+}
+/* ---- controls ---- */
+$('modeSel').onchange=e=>{ const [m,l]=e.target.value.split('|'); S.mode=m; S.level=l; cancelTimer(); renderWork(); };
+$('btnCheck').onclick=check;
+$('btnRepeat').onclick=repeatSentence;
+$('btnNext').onclick=()=>{ cancelTimer(); nextSentence(true); };
+$('btnPrev').onclick=()=>{ cancelTimer(); prevSentence(); };
+$('btnClear').onclick=()=>{ document.querySelectorAll('#dsub .din').forEach(i=>{ i.value=''; i.classList.remove('correct','wrong'); }); cancelTimer(); const f=document.querySelector('#dsub .din'); if(f) f.focus(); };
+$('btnAns').onclick=()=>{ document.querySelectorAll('#dsub .din').forEach(i=>{ i.value=i.dataset.answer; i.classList.remove('correct','wrong'); }); };
+$('btnHint').onclick=()=>{
+  const inps=[...document.querySelectorAll('#dsub .din')];
+  const t=inps.find(x=>norm(x.value)!==norm(x.dataset.answer));
+  if(t){ t.value=t.dataset.answer; t.classList.remove('wrong'); }
+};
+$('btnDone').onclick=()=>{ const d=cur(); S.done[d.pid+':'+S.si]=1; saveDone(); renderEx(); };
+$('trCk').onchange=()=>{ renderTranscript(cur()); renderSentList(); };
+document.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('[data-sp]').forEach(x=>x.classList.remove('onx')); b.classList.add('onx'); au.playbackRate=parseFloat(b.dataset.sp);
+});
+document.addEventListener('keydown', e=>{
+  const tag=(document.activeElement?.tagName||'').toLowerCase();
+  const inInput = tag==='input' && document.activeElement?.classList?.contains('din');
+  if(e.keyCode===13 && !inInput){ e.preventDefault(); check(); return; }
+  if(e.shiftKey && e.keyCode===39){ e.preventDefault(); cancelTimer(); nextSentence(true); return; }
+  if(e.shiftKey && e.keyCode===37){ e.preventDefault(); cancelTimer(); prevSentence(); return; }
+  if((e.keyCode===220 || e.key==='\\') && !inInput){ e.preventDefault(); repeatSentence(); return; }
+  if(e.key===' ' && !inInput && tag!=='textarea' && tag!=='button' && tag!=='select'){ e.preventDefault(); au.paused?au.play().catch(()=>{}):au.pause(); }
+});
+function renderAll(){ renderFilters(); renderPlist(); const d=cur(); setAudio(d); renderSentList(); renderWork(); renderEx(); sideProgress(); }
+
+/* ================= nạp dữ liệu từ thư mục (cần chạy qua http server) ================= */
+const JSON_NAMES = n => ['toeic-test-data.json','toeic-test'+n+'-data.json','toeic-test'+n+'-dictation.json','data.json'];
+function normalizeData(raw){
+  const arr = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.problems) ? raw.problems : null);
+  if(!arr || !arr.length) return null;
+  const out=[];
+  for(const x of arr){
+    const its = x.items || x.subs; if(!Array.isArray(its)) return null;
+    out.push({ part:+x.part, pid:+x.pid, title:String(x.title||''), audio:x.audio||'', file:x.file||String(x.audio||'').split('/').pop(),
+      items: its.map(i=>({ time:+i.time, en:String(i.en||''), vi:String(i.vi||'') })).sort((a,b)=>a.time-b.time) });
+  }
+  out.sort((a,b)=>a.part-b.part||a.pid-b.pid);
+  return out;
+}
+async function getJSON(url){ const r=await fetch(url,{cache:'no-store'}); if(!r.ok) throw new Error(r.status); return r.json(); }
+async function listDir(url){
+  try{ const r=await fetch(url,{cache:'no-store'}); if(!r.ok) return []; const t=await r.text();
+    return [...t.matchAll(/href="([^"?#]+)"/g)].map(m=>decodeURIComponent(m[1])).filter(h=>!h.startsWith('/')&&!h.startsWith('..')&&!h.includes('://')); }catch(e){ return []; }
+}
+async function loadFolder(folder){
+  const n=(folder.match(/\d+/)||[''])[0];
+  const names=[...JSON_NAMES(n)];
+  (await listDir(folder+'/')).filter(h=>/\.json$/i.test(h)).forEach(h=>{ if(!names.includes(h)) names.push(h); });
+  for(const nm of names){
+    try{ const d=normalizeData(await getJSON(folder+'/'+nm)); if(d) return {folder, file:nm, data:d}; }catch(e){}
+  }
+  return null;
+}
+/* Trên GitHub Pages: hỏi GitHub API xem repo có những thư mục nào (tên thư mục tuỳ ý, không cần tests.json).
+   Kết quả được nhớ trong localStorage để lỡ hết lượt gọi API (60 lần/giờ) vẫn dùng được bản cũ. */
+async function githubFolders(){
+  const m=location.hostname.match(/^([^.]+)\.github\.io$/); if(!m) return null;
+  const repo=location.pathname.split('/')[1]; if(!repo) return null;
+  const key='toeic-gh-folders:'+m[1]+'/'+repo;
+  try{
+    const r=await fetch('https://api.github.com/repos/'+m[1]+'/'+repo+'/contents/');
+    if(!r.ok) throw new Error(r.status);
+    const list=(await r.json()).filter(x=>x.type==='dir'&&!x.name.startsWith('.')).map(x=>x.name);
+    try{ localStorage.setItem(key,JSON.stringify(list)); }catch(e){}
+    return list;
+  }catch(e){ try{ return JSON.parse(localStorage.getItem(key)||'null'); }catch(x){ return null; } }
+}
+async function discover(){
+  const set=new Set();
+  /* 1) serve.py (chạy local); 2) GitHub API (GitHub Pages); 3) tests.json tuỳ chọn; 4) đoán test1..test30 nếu không có cách nào ở trên */
+  try{ (await getJSON('__folders__')).forEach(f=>set.add(f)); }catch(e){}
+  const gh=await githubFolders(); if(gh) gh.forEach(f=>set.add(f));
+  try{ const m=await getJSON('tests.json'); (Array.isArray(m)?m:[]).forEach(f=>set.add(typeof f==='string'?f:f.folder)); }catch(e){}
+  (await listDir('./')).filter(h=>h.endsWith('/')).forEach(h=>set.add(h.replace(/\/$/,'')));
+  if(!set.size) for(let i=1;i<=30;i++) set.add('test'+i);
+  const folders=[...set].filter(Boolean).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'}));
+  return (await Promise.all(folders.map(loadFolder))).filter(Boolean);
+}
+function showFatal(html){ $('main').innerHTML='<div class="card fatal">'+html+'</div>'; $('testInfo').textContent=''; }
+
+
+/* ---- giao diện điện thoại: sidebar thành menu, chọn bài xong tự đóng ---- */
+$('btnMenu').onclick=()=>document.body.classList.toggle('menu');
+document.querySelectorAll('.themeBtn').forEach(b=>b.onclick=()=>{
+  const t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',t);
+  try{ localStorage.setItem('toeic-theme',t); }catch(e){}
+  const m=document.querySelector('meta[name=theme-color]'); if(m) m.content=t==='dark'?'#0d1218':'#eef1f5';
+});
+$('plist').addEventListener('click',e=>{ if(e.target.closest('button')) document.body.classList.remove('menu'); });
+setInterval(()=>{ const t=$('pTitle'); if(t) $('topTitle').textContent=t.textContent; },800);
+/* ---- ĐỒNG BỘ TIẾN TRÌNH QUA GOOGLE APPS SCRIPT (tuỳ chọn) ----
+   Dán link Web app (.../exec) vào SYNC_URL, hoặc bấm "⚙ Cài đặt" trong sidebar để nhập.
+   Để trống = chỉ lưu localStorage như cũ. Tiến trình chỉ có thêm "done", nên gộp = hợp của 2 bên. */
+const SYNC_URL = "";
+let CUR_FOLDER = "", syncTO = null, syncBusy = false;
+const syncUrl = () => { try{ return localStorage.getItem('toeic-sync-url') || SYNC_URL; }catch(e){ return SYNC_URL; } };
+const syncUid = () => { try{ return localStorage.getItem('toeic-sync-uid') || ''; }catch(e){ return ''; } };
+const dirtyKey = () => 'toeic-sync-dirty:' + CUR_FOLDER;
+function syncStat(t){ const e=$('syncStat'); if(e) e.textContent=t; }
+function syncOn(){ return !!(syncUrl() && syncUid() && CUR_FOLDER); }
+function mergeDone(remote){
+  let changed=false;
+  if(remote && typeof remote==='object') for(const k in remote){ if(remote[k] && !S.done[k]){ S.done[k]=1; changed=true; } }
+  return changed;
+}
+function applyLocal(){ try{ localStorage.setItem(DONE_KEY, JSON.stringify(S.done)); }catch(e){} sideProgress(); renderSentList(); try{renderEx();}catch(e){} }
+async function syncPull(){
+  if(!syncOn()){ syncStat(syncUrl()?'Chưa có mã đồng bộ':'Chưa bật đồng bộ'); return; }
+  const folder=CUR_FOLDER; syncStat('Đang tải…');
+  try{
+    const r=await fetch(syncUrl()+'?uid='+encodeURIComponent(syncUid())+'&folder='+encodeURIComponent(folder));
+    const remote=await r.json();
+    if(folder!==CUR_FOLDER) return;               // đã đổi test trong lúc chờ
+    if(mergeDone(remote)) applyLocal();
+    let dirty=false; try{ dirty=!!localStorage.getItem(dirtyKey()); }catch(e){}
+    const missing=Object.keys(S.done).some(k=>S.done[k] && !(remote&&remote[k]));
+    if(dirty||missing) await syncPush(); else syncStat('Đã đồng bộ');
+  }catch(e){ syncStat('Offline – sẽ thử lại'); }
+}
+function syncSchedule(){
+  if(!syncOn()) return;
+  try{ localStorage.setItem(dirtyKey(),'1'); }catch(e){}
+  syncStat('Chờ gửi…'); clearTimeout(syncTO); syncTO=setTimeout(syncPush,1500);
+}
+async function syncPush(){
+  if(!syncOn() || syncBusy) return;
+  const folder=CUR_FOLDER, key='toeic-sync-dirty:'+folder; syncBusy=true; syncStat('Đang gửi…');
+  try{
+    const r=await fetch(syncUrl(),{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({uid:syncUid(),folder,data:S.done})});
+    const res=await r.json();
+    if(res && res.ok===false) throw new Error(res.error||'lỗi');
+    try{ localStorage.removeItem(key); }catch(e){}
+    if(folder===CUR_FOLDER){ if(res && mergeDone(res.data)) applyLocal(); syncStat('Đã đồng bộ'); }
+  }catch(e){ syncStat('Offline – sẽ thử lại'); }
+  syncBusy=false;
+}
+function syncSettings(){
+  let url=prompt('Link Web app Apps Script (kết thúc bằng /exec).\nĐể trống = tắt đồng bộ:', syncUrl());
+  if(url===null) return;
+  url=url.trim();
+  let uid=syncUid();
+  if(url){
+    const def=uid||Math.random().toString(36).slice(2,6)+Math.random().toString(36).slice(2,6)+Math.random().toString(36).slice(2,6);
+    const u=prompt('Mã đồng bộ (bí mật). Nhập CÙNG mã này trên mọi thiết bị.\nGiữ mã gợi ý nếu đây là thiết bị đầu tiên:', def);
+    if(u===null) return; uid=u.trim();
+  }
+  try{ localStorage.setItem('toeic-sync-url',url); localStorage.setItem('toeic-sync-uid',uid); }catch(e){}
+  syncPull();
+}
+$('btnSync').onclick=syncSettings;
+window.addEventListener('online',()=>syncPull());
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') syncPull(); });
+function loadTest(t){
+  DATA=t.data; BASE=t.folder+'/'; CUR_FOLDER=t.folder; DONE_KEY='toeic-offline-done:'+t.folder; loadDone();
+  Object.assign(S,{filter:0,pi:0,si:0}); cancelTimer(); cancelReplay(); au.pause();
+  const ns=DATA.reduce((a,d)=>a+d.items.length,0);
+  $('testInfo').textContent=DATA.length+' bài / '+ns+' câu · thư mục '+t.folder+'/';
+  document.title='STUDY4 Offline – '+testLabel(t);
+  try{ localStorage.setItem('toeic-offline-last',t.folder); }catch(e){}
+  renderAll(); syncPull();
+}
+function testLabel(t){ const m=(t.data[0].title||'').replace(/\s*-\s*Part.*$/,'').replace(/^TOEIC LR Collection \d+\s*/,''); return m||t.folder; }
+(async function boot(){
+  if(location.protocol==='file:'){
+    showFatal('<b>⚠ Đang mở bằng file:// nên trình duyệt chặn đọc file json.</b><br><br>Mở terminal trong thư mục chứa <code>index.html</code> và chạy:<br><code>python -m http.server 8000</code><br>rồi vào <b>http://localhost:8000</b> (hoặc bấm đúp <code>start.bat</code> / chạy <code>./start.sh</code>).');
+    return;
+  }
+  const tests=await discover();
+  if(!tests.length){ showFatal('<b>Không tìm thấy dữ liệu.</b><br>Cạnh <code>index.html</code> cần có thư mục (vd <code>test1/</code>) chứa <code>toeic-test-data.json</code> và thư mục <code>audios/</code>.'); return; }
+  const sel=$('testSel'); sel.innerHTML='';
+  tests.forEach((t,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=testLabel(t)+'  ('+t.folder+')'; sel.appendChild(o); });
+  sel.onchange=()=>loadTest(tests[+sel.value]);
+  let start=0; try{ const last=new URLSearchParams(location.search).get('test')||localStorage.getItem('toeic-offline-last'); const k=tests.findIndex(t=>t.folder===last); if(k>=0) start=k; }catch(e){}
+  sel.value=start; loadTest(tests[start]);
+})();
+</script></body></html>
