@@ -13,6 +13,8 @@ button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .hint{color:var(--muted);font-size:13px}
+.fsctl{display:inline-flex;gap:4px;margin-left:auto}
+.fsctl button{padding:6px 11px!important;font-weight:600}
 /* thanh trên (chỉ điện thoại) */
 #topbar{display:none}
 /* sidebar */
@@ -29,8 +31,6 @@ h1{font-size:17px;font-weight:700;letter-spacing:-.01em;margin:0}
 .progress{font-size:13px;color:var(--muted)}
 .bar{height:6px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
-.sync{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--muted);padding:6px 0;border-top:1px solid var(--line)}
-.sync button{background:none;border:0;color:var(--accent);padding:2px 0;font-size:12.5px;text-decoration:underline;text-underline-offset:3px}
 .plist{display:flex;flex-direction:column;gap:6px}
 .plist button{display:flex;align-items:center;gap:6px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 10px;font-size:13.5px;transition:background .15s,border-color .15s}
 .plist button:hover{background:var(--surface2)}
@@ -70,7 +70,7 @@ audio{width:100%;margin:10px 0 4px;height:44px}
 #btnHint{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
 #btnDone{background:var(--ok-soft);border-color:transparent;color:var(--ok);font-weight:600;margin-left:auto}
 /* khung điền từ: điểm nhấn của giao diện */
-.dsub{font-family:var(--serif);font-size:clamp(19px,2.4vw,23px);line-height:2.6;background-color:var(--surface2);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(2.6em - 1px),var(--rule) calc(2.6em - 1px),var(--rule) 2.6em);background-origin:content-box;background-repeat:no-repeat;border:1px solid var(--line);border-radius:12px;padding:12px 20px 16px;margin:12px 0}
+.dsub{font-family:var(--serif);font-size:var(--dfs,clamp(19px,2.4vw,23px));line-height:2.6;background-color:var(--surface2);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(2.6em - 1px),var(--rule) calc(2.6em - 1px),var(--rule) 2.6em);background-origin:content-box;background-repeat:no-repeat;border:1px solid var(--line);border-radius:12px;padding:12px 20px 16px;margin:12px 0}
 input.din{font-family:var(--serif);font-size:.92em;color:var(--ink);text-align:center;height:1.5em;min-width:3em;margin:0 3px;padding:0 6px;border:0;border-bottom:2px solid var(--accent);border-radius:6px 6px 0 0;background:var(--accent-soft);vertical-align:baseline}
 input.din:focus{outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 35%,transparent)}
 input.din.correct{border-bottom-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
@@ -101,14 +101,23 @@ button.mini:hover{border-color:var(--accent);color:var(--accent)}
   #side .brand .themeBtn{display:none}
   #main{padding:12px 12px calc(32px + env(safe-area-inset-bottom))}
   .card{padding:14px;border-radius:12px}
-  .sentlist{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+  #main{padding-top:0}
+  #main>.card:first-child{position:sticky;top:0;z-index:20;max-width:none;margin:0 -12px 12px;border-top:0;border-radius:0 0 14px 14px;padding:8px 12px 10px}
+  #pTitle{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #pMeta{display:none}
+  #main>.card:first-child .row{flex-wrap:nowrap;overflow-x:auto;margin:6px 0;scrollbar-width:none}
+  #main>.card:first-child .row>*{flex:none}
+  #main>.card:first-child .row button{min-height:0;padding:5px 11px}
+  audio{height:40px;margin:2px 0}
+  .sentlist{margin-top:4px}
+  .sentlist{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
   .sentlist button{flex:none;max-width:70vw}
   .row button,.row select{min-height:44px}
   .row:has(#btnCheck){display:grid;grid-template-columns:repeat(3,1fr)}
   .row:has(#btnCheck) #btnCheck{grid-column:1/-1;order:-1}
   .row:has(#btnCheck) button{padding-left:6px;padding-right:6px}
   #btnDone{margin-left:0;flex:1 1 100%}
-  .dsub{line-height:2.4;padding:8px 14px 14px;font-size:20px}
+  .dsub{line-height:2.4;padding:8px 14px 14px;font-size:var(--dfs,20px)}
   .guide{display:none}
   .plist button{padding:12px 10px}
   .filters button{padding:8px 14px}
@@ -124,7 +133,6 @@ button.mini:hover{border-color:var(--accent);color:var(--accent)}
 <div class="sub" id="testInfo">Đang tải dữ liệu…</div>
 <div class="filters" id="filters"></div>
 <div class="prog"><div class="progress" id="sideProgress"></div><div class="bar"><i id="barFill"></i></div></div>
-<div class="sync" id="syncBox"><span id="syncStat">Chưa bật đồng bộ</span><button id="btnSync" type="button">Cài đặt</button></div>
 <div class="plist" id="plist"></div>
 </div>
 <div id="main">
@@ -149,6 +157,7 @@ button.mini:hover{border-color:var(--accent);color:var(--accent)}
 <option value="word|HARD">Điền từ (khó)</option>
 <option value="sentence|NORMAL">Chép cả câu</option>
 </select>
+<span class="fsctl"><button id="fsDown" type="button" aria-label="Giảm cỡ chữ">A−</button><button id="fsUp" type="button" aria-label="Tăng cỡ chữ">A+</button></span>
 </div>
 <div id="support"></div>
 <div class="dsub" id="dsub"></div>
@@ -225,7 +234,7 @@ const escH = s => (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/
 const escA = s => (s||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
 /* ---- state ---- */
 const S = { filter:0, pi:0, si:0, mode:'word', level:'NORMAL', done:{} };
-function loadDone(){ S.done={}; try{ Object.assign(S.done, JSON.parse(localStorage.getItem(DONE_KEY)||'{}')); }catch(e){} }
+function loadDone(){ S.done={}; }
 let Dflag = true;      // true = được phép nhảy active theo audio (sau khi user điều hướng/seek)
 let timerId = null, replayTO = null;
 const $ = id => document.getElementById(id);
@@ -233,7 +242,7 @@ const au = $('au');
 const filtered = () => DATA.map((d,i)=>({...d, gi:i})).filter(d=>!S.filter||d.part===S.filter);
 const cur = () => { const f=filtered(); return f[Math.min(S.pi, f.length-1)]; };
 const fmt = ms => { const s=ms/1000, m=Math.floor(s/60); return m+':'+(s%60).toFixed(1).padStart(4,'0'); };
-function saveDone(){ try{ localStorage.setItem(DONE_KEY, JSON.stringify(S.done)); }catch(e){} sideProgress(); renderSentList(); try{renderEx();}catch(e){} syncSchedule(); }
+function saveDone(){ sideProgress(); renderSentList(); try{renderEx();}catch(e){} }
 function cancelTimer(){ if(timerId){ clearInterval(timerId); timerId=null; } $('timerWrap').style.display='none'; }
 function cancelReplay(){ if(replayTO){ clearTimeout(replayTO); replayTO=null; } }
 /* ---- sidebar ---- */
@@ -483,7 +492,7 @@ async function loadFolder(folder){
    Kết quả được nhớ trong localStorage để lỡ hết lượt gọi API (60 lần/giờ) vẫn dùng được bản cũ. */
 async function githubFolders(){
   const m=location.hostname.match(/^([^.]+)\.github\.io$/); if(!m) return null;
-  const repo=location.pathname.split('/')[1]; if(!repo) return null;
+  let repo=location.pathname.split('/')[1]||''; if(!repo||/\.html?$/i.test(repo)) repo=location.hostname; /* repo dạng <user>.github.io thì trang nằm ở gốc */
   const key='toeic-gh-folders:'+m[1]+'/'+repo;
   try{
     const r=await fetch('https://api.github.com/repos/'+m[1]+'/'+repo+'/contents/');
@@ -508,6 +517,19 @@ function showFatal(html){ $('main').innerHTML='<div class="card fatal">'+html+'<
 
 
 /* ---- giao diện điện thoại: sidebar thành menu, chọn bài xong tự đóng ---- */
+
+/* ---- cỡ chữ khung điền từ (nhớ lại giữa các lần mở) ---- */
+(function(){
+  const KEY='toeic-fs', root=document.documentElement;
+  try{ const v=+localStorage.getItem(KEY); if(v>=14&&v<=40) root.style.setProperty('--dfs',v+'px'); }catch(e){}
+  function step(d){
+    const el=document.querySelector('.dsub');
+    const cur=parseFloat(root.style.getPropertyValue('--dfs'))||(el?parseFloat(getComputedStyle(el).fontSize):20);
+    const v=Math.max(14,Math.min(40,Math.round(cur+d)));
+    root.style.setProperty('--dfs',v+'px'); try{ localStorage.setItem(KEY,v); }catch(e){}
+  }
+  $('fsDown').onclick=()=>step(-2); $('fsUp').onclick=()=>step(2);
+})();
 $('btnMenu').onclick=()=>document.body.classList.toggle('menu');
 document.querySelectorAll('.themeBtn').forEach(b=>b.onclick=()=>{
   const t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
@@ -517,76 +539,14 @@ document.querySelectorAll('.themeBtn').forEach(b=>b.onclick=()=>{
 });
 $('plist').addEventListener('click',e=>{ if(e.target.closest('button')) document.body.classList.remove('menu'); });
 setInterval(()=>{ const t=$('pTitle'); if(t) $('topTitle').textContent=t.textContent; },800);
-/* ---- ĐỒNG BỘ TIẾN TRÌNH QUA GOOGLE APPS SCRIPT (tuỳ chọn) ----
-   Dán link Web app (.../exec) vào SYNC_URL, hoặc bấm "⚙ Cài đặt" trong sidebar để nhập.
-   Để trống = chỉ lưu localStorage như cũ. Tiến trình chỉ có thêm "done", nên gộp = hợp của 2 bên. */
-const SYNC_URL = "";
-let CUR_FOLDER = "", syncTO = null, syncBusy = false;
-const syncUrl = () => { try{ return localStorage.getItem('toeic-sync-url') || SYNC_URL; }catch(e){ return SYNC_URL; } };
-const syncUid = () => { try{ return localStorage.getItem('toeic-sync-uid') || ''; }catch(e){ return ''; } };
-const dirtyKey = () => 'toeic-sync-dirty:' + CUR_FOLDER;
-function syncStat(t){ const e=$('syncStat'); if(e) e.textContent=t; }
-function syncOn(){ return !!(syncUrl() && syncUid() && CUR_FOLDER); }
-function mergeDone(remote){
-  let changed=false;
-  if(remote && typeof remote==='object') for(const k in remote){ if(remote[k] && !S.done[k]){ S.done[k]=1; changed=true; } }
-  return changed;
-}
-function applyLocal(){ try{ localStorage.setItem(DONE_KEY, JSON.stringify(S.done)); }catch(e){} sideProgress(); renderSentList(); try{renderEx();}catch(e){} }
-async function syncPull(){
-  if(!syncOn()){ syncStat(syncUrl()?'Chưa có mã đồng bộ':'Chưa bật đồng bộ'); return; }
-  const folder=CUR_FOLDER; syncStat('Đang tải…');
-  try{
-    const r=await fetch(syncUrl()+'?uid='+encodeURIComponent(syncUid())+'&folder='+encodeURIComponent(folder));
-    const remote=await r.json();
-    if(folder!==CUR_FOLDER) return;               // đã đổi test trong lúc chờ
-    if(mergeDone(remote)) applyLocal();
-    let dirty=false; try{ dirty=!!localStorage.getItem(dirtyKey()); }catch(e){}
-    const missing=Object.keys(S.done).some(k=>S.done[k] && !(remote&&remote[k]));
-    if(dirty||missing) await syncPush(); else syncStat('Đã đồng bộ');
-  }catch(e){ syncStat('Offline – sẽ thử lại'); }
-}
-function syncSchedule(){
-  if(!syncOn()) return;
-  try{ localStorage.setItem(dirtyKey(),'1'); }catch(e){}
-  syncStat('Chờ gửi…'); clearTimeout(syncTO); syncTO=setTimeout(syncPush,1500);
-}
-async function syncPush(){
-  if(!syncOn() || syncBusy) return;
-  const folder=CUR_FOLDER, key='toeic-sync-dirty:'+folder; syncBusy=true; syncStat('Đang gửi…');
-  try{
-    const r=await fetch(syncUrl(),{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({uid:syncUid(),folder,data:S.done})});
-    const res=await r.json();
-    if(res && res.ok===false) throw new Error(res.error||'lỗi');
-    try{ localStorage.removeItem(key); }catch(e){}
-    if(folder===CUR_FOLDER){ if(res && mergeDone(res.data)) applyLocal(); syncStat('Đã đồng bộ'); }
-  }catch(e){ syncStat('Offline – sẽ thử lại'); }
-  syncBusy=false;
-}
-function syncSettings(){
-  let url=prompt('Link Web app Apps Script (kết thúc bằng /exec).\nĐể trống = tắt đồng bộ:', syncUrl());
-  if(url===null) return;
-  url=url.trim();
-  let uid=syncUid();
-  if(url){
-    const def=uid||Math.random().toString(36).slice(2,6)+Math.random().toString(36).slice(2,6)+Math.random().toString(36).slice(2,6);
-    const u=prompt('Mã đồng bộ (bí mật). Nhập CÙNG mã này trên mọi thiết bị.\nGiữ mã gợi ý nếu đây là thiết bị đầu tiên:', def);
-    if(u===null) return; uid=u.trim();
-  }
-  try{ localStorage.setItem('toeic-sync-url',url); localStorage.setItem('toeic-sync-uid',uid); }catch(e){}
-  syncPull();
-}
-$('btnSync').onclick=syncSettings;
-window.addEventListener('online',()=>syncPull());
-document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') syncPull(); });
 function loadTest(t){
-  DATA=t.data; BASE=t.folder+'/'; CUR_FOLDER=t.folder; DONE_KEY='toeic-offline-done:'+t.folder; loadDone();
+  DATA=t.data; BASE=t.folder+'/'; DONE_KEY='toeic-offline-done:'+t.folder; loadDone();
   Object.assign(S,{filter:0,pi:0,si:0}); cancelTimer(); cancelReplay(); au.pause();
   const ns=DATA.reduce((a,d)=>a+d.items.length,0);
   $('testInfo').textContent=DATA.length+' bài / '+ns+' câu · thư mục '+t.folder+'/';
   document.title='STUDY4 Offline – '+testLabel(t);
   try{ localStorage.setItem('toeic-offline-last',t.folder); }catch(e){}
-  renderAll(); syncPull();
+  renderAll();
 }
 function testLabel(t){ const m=(t.data[0].title||'').replace(/\s*-\s*Part.*$/,'').replace(/^TOEIC LR Collection \d+\s*/,''); return m||t.folder; }
 (async function boot(){
