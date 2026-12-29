@@ -1,0 +1,2448 @@
+[
+  {
+    "part": 1,
+    "pid": 1,
+    "title": "TOEIC Test 2 - Part 1 - câu 1",
+    "audio": "audios/1_audio.mp3",
+    "file": "1_audio.mp3",
+    "items": [
+      {
+        "time": 5930,
+        "en": "(A) A man is closing a metal gate.",
+        "vi": "(A) Một người đàn ông đang đóng cánh cổng kim loại."
+      },
+      {
+        "time": 9680,
+        "en": "(B) A man is walking down a stone path.",
+        "vi": "(B) Một người đàn ông đang đi dọc con đường lát đá."
+      },
+      {
+        "time": 13730,
+        "en": "(C) Some potted plants line a walkway.",
+        "vi": "(C) Vài chậu cây xếp dọc lối đi."
+      },
+      {
+        "time": 17680,
+        "en": "(D) Some flags are hanging from balconies.",
+        "vi": "(D) Vài lá cờ đang treo trên các ban công."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "pid": 2,
+    "title": "TOEIC Test 2 - Part 1 - câu 2",
+    "audio": "audios/2_audio.mp3",
+    "file": "2_audio.mp3",
+    "items": [
+      {
+        "time": 6100,
+        "en": "(A) Some shopping bags have been placed on a train platform.",
+        "vi": "(A) Vài túi mua sắm đã được đặt trên sân ga."
+      },
+      {
+        "time": 11320,
+        "en": "(B) Some people are lined up to buy train tickets.",
+        "vi": "(B) Một số người đang xếp hàng mua vé tàu."
+      },
+      {
+        "time": 16040,
+        "en": "(C) A woman is pulling her luggage behind her.",
+        "vi": "(C) Một người phụ nữ đang kéo hành lý theo sau."
+      },
+      {
+        "time": 20210,
+        "en": "(D) A man is leaning against a railing.",
+        "vi": "(D) Một người đàn ông đang tựa vào lan can."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "pid": 3,
+    "title": "TOEIC Test 2 - Part 1 - câu 3",
+    "audio": "audios/3_audio.mp3",
+    "file": "3_audio.mp3",
+    "items": [
+      {
+        "time": 6470,
+        "en": "(A) Some wooden planks are leaning against a wall.",
+        "vi": "(A) Vài tấm ván gỗ đang dựng tựa vào tường."
+      },
+      {
+        "time": 10920,
+        "en": "(B) A vehicle is parked next to a building.",
+        "vi": "(B) Một chiếc xe đang đỗ cạnh tòa nhà."
+      },
+      {
+        "time": 15110,
+        "en": "(C) Some stones have been stacked on a pallet.",
+        "vi": "(C) Vài viên đá đã được xếp chồng trên pa-lét."
+      },
+      {
+        "time": 19220,
+        "en": "(D) A package has been left near a door.",
+        "vi": "(D) Một kiện hàng đã được để gần cửa."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "pid": 4,
+    "title": "TOEIC Test 2 - Part 1 - câu 4",
+    "audio": "audios/4_audio.mp3",
+    "file": "4_audio.mp3",
+    "items": [
+      {
+        "time": 6180,
+        "en": "(A) A man is holding up his phone.",
+        "vi": "(A) Một người đàn ông đang giơ điện thoại lên."
+      },
+      {
+        "time": 9830,
+        "en": "(B) A man is pinning a note to a bulletin board.",
+        "vi": "(B) Một người đàn ông đang ghim tờ ghi chú lên bảng tin."
+      },
+      {
+        "time": 14220,
+        "en": "(C) A man is dropping an item into a bin.",
+        "vi": "(C) Một người đàn ông đang thả một món đồ vào thùng."
+      },
+      {
+        "time": 18320,
+        "en": "(D) A man is washing some windows.",
+        "vi": "(D) Một người đàn ông đang lau cửa sổ."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "pid": 5,
+    "title": "TOEIC Test 2 - Part 1 - câu 5",
+    "audio": "audios/5_audio.mp3",
+    "file": "5_audio.mp3",
+    "items": [
+      {
+        "time": 6390,
+        "en": "(A) She's tying the back of her apron.",
+        "vi": "(A) Cô ấy đang buộc dây tạp dề sau lưng."
+      },
+      {
+        "time": 10400,
+        "en": "(B) She's reaching for food on a shelf.",
+        "vi": "(B) Cô ấy đang với lấy thức ăn trên kệ."
+      },
+      {
+        "time": 14290,
+        "en": "(C) She's working at a counter.",
+        "vi": "(C) Cô ấy đang làm việc ở quầy bếp."
+      },
+      {
+        "time": 17660,
+        "en": "(D) She's putting food into a refrigerator.",
+        "vi": "(D) Cô ấy đang cất thức ăn vào tủ lạnh."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "pid": 6,
+    "title": "TOEIC Test 2 - Part 1 - câu 6",
+    "audio": "audios/6_audio.mp3",
+    "file": "6_audio.mp3",
+    "items": [
+      {
+        "time": 6400,
+        "en": "(A) He's setting up a buffet.",
+        "vi": "(A) Anh ấy đang bày tiệc buffet."
+      },
+      {
+        "time": 9950,
+        "en": "(B) He's putting plates on dining tables.",
+        "vi": "(B) Anh ấy đang đặt đĩa lên bàn ăn."
+      },
+      {
+        "time": 14200,
+        "en": "(C) He's watering some plants in a garden.",
+        "vi": "(C) Anh ấy đang tưới cây trong vườn."
+      },
+      {
+        "time": 18390,
+        "en": "(D) He's carrying food up a stairway.",
+        "vi": "(D) Anh ấy đang bưng thức ăn lên cầu thang."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 7,
+    "title": "TOEIC Test 2 - Part 2 - câu 7",
+    "audio": "audios/7_audio.mp3",
+    "file": "7_audio.mp3",
+    "items": [
+      {
+        "time": 2220,
+        "en": "Will you order the pasta or the chicken?",
+        "vi": "Bạn sẽ gọi mì Ý hay gà?"
+      },
+      {
+        "time": 5130,
+        "en": "(A) I'll have the pasta.",
+        "vi": "(A) Tôi sẽ dùng mì Ý."
+      },
+      {
+        "time": 8120,
+        "en": "(B) Yes, I studied Italian.",
+        "vi": "(B) Vâng, tôi đã học tiếng Ý."
+      },
+      {
+        "time": 11660,
+        "en": "(C) I think we should paint the kitchen.",
+        "vi": "(C) Tôi nghĩ chúng ta nên sơn lại nhà bếp."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 8,
+    "title": "TOEIC Test 2 - Part 2 - câu 8",
+    "audio": "audios/8_audio.mp3",
+    "file": "8_audio.mp3",
+    "items": [
+      {
+        "time": 1980,
+        "en": "Who should I talk to about getting a ticket to Bangkok?",
+        "vi": "Tôi nên hỏi ai về việc mua vé đi Bangkok?"
+      },
+      {
+        "time": 5790,
+        "en": "(A) How about after the conference?",
+        "vi": "(A) Sau hội nghị thì sao?"
+      },
+      {
+        "time": 9470,
+        "en": "(B) The agent at the ticket counter.",
+        "vi": "(B) Nhân viên ở quầy vé."
+      },
+      {
+        "time": 13170,
+        "en": "(C) In front of the theater.",
+        "vi": "(C) Ở phía trước nhà hát."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 9,
+    "title": "TOEIC Test 2 - Part 2 - câu 9",
+    "audio": "audios/9_audio.mp3",
+    "file": "9_audio.mp3",
+    "items": [
+      {
+        "time": 2070,
+        "en": "Would you like the report to be e-mailed or printed out?",
+        "vi": "Anh muốn nhận báo cáo qua email hay bản in?"
+      },
+      {
+        "time": 5750,
+        "en": "(A) An electric heater.",
+        "vi": "(A) Một chiếc máy sưởi điện."
+      },
+      {
+        "time": 8710,
+        "en": "(B) Page 25.",
+        "vi": "(B) Trang 25."
+      },
+      {
+        "time": 11860,
+        "en": "(C) Either way is fine.",
+        "vi": "(C) Cách nào cũng được."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 10,
+    "title": "TOEIC Test 2 - Part 2 - câu 10",
+    "audio": "audios/10_audio.mp3",
+    "file": "10_audio.mp3",
+    "items": [
+      {
+        "time": 2030,
+        "en": "Have you decided how much to charge for your concert tickets?",
+        "vi": "Bạn đã quyết định giá vé hòa nhạc chưa?"
+      },
+      {
+        "time": 6400,
+        "en": "(A) Yes—fifteen dollars each.",
+        "vi": "(A) Rồi, mỗi vé 15 đô la."
+      },
+      {
+        "time": 10280,
+        "en": "(B) I've read about that.",
+        "vi": "(B) Tôi có đọc về chuyện đó."
+      },
+      {
+        "time": 13460,
+        "en": "(C) A jazz band.",
+        "vi": "(C) Một ban nhạc jazz."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 11,
+    "title": "TOEIC Test 2 - Part 2 - câu 11",
+    "audio": "audios/11_audio.mp3",
+    "file": "11_audio.mp3",
+    "items": [
+      {
+        "time": 2370,
+        "en": "How often does the store offer a sales promotion?",
+        "vi": "Cửa hàng tổ chức khuyến mãi bao lâu một lần?"
+      },
+      {
+        "time": 6060,
+        "en": "(A) A discount on appliances.",
+        "vi": "(A) Giảm giá đồ gia dụng."
+      },
+      {
+        "time": 9620,
+        "en": "(B) Sure, I can buy some.",
+        "vi": "(B) Được chứ, tôi có thể mua một ít."
+      },
+      {
+        "time": 12850,
+        "en": "(C) Every three months.",
+        "vi": "(C) Ba tháng một lần."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 12,
+    "title": "TOEIC Test 2 - Part 2 - câu 12",
+    "audio": "audios/12_audio.mp3",
+    "file": "12_audio.mp3",
+    "items": [
+      {
+        "time": 2180,
+        "en": "The tour starts at noon today, doesn't it?",
+        "vi": "Hôm nay chuyến tham quan bắt đầu lúc 12 giờ trưa, phải không?"
+      },
+      {
+        "time": 5120,
+        "en": "(A) Please start this washing machine.",
+        "vi": "(A) Làm ơn khởi động máy giặt này."
+      },
+      {
+        "time": 8630,
+        "en": "(B) He's playing a folk tune.",
+        "vi": "(B) Anh ấy đang chơi một giai điệu dân ca."
+      },
+      {
+        "time": 11900,
+        "en": "(C) No—it's been postponed an hour.",
+        "vi": "(C) Không, nó đã bị hoãn lại một tiếng."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 13,
+    "title": "TOEIC Test 2 - Part 2 - câu 13",
+    "audio": "audios/13_audio.mp3",
+    "file": "13_audio.mp3",
+    "items": [
+      {
+        "time": 2400,
+        "en": "Let's begin our meeting about the Taylor project.",
+        "vi": "Chúng ta bắt đầu họp về dự án Taylor nhé."
+      },
+      {
+        "time": 6020,
+        "en": "(A) Good idea—we have a lot to get through.",
+        "vi": "(A) Ý hay đấy, chúng ta có nhiều việc cần giải quyết."
+      },
+      {
+        "time": 10210,
+        "en": "(B) Some project proposals.",
+        "vi": "(B) Vài bản đề xuất dự án."
+      },
+      {
+        "time": 13560,
+        "en": "(C) No, in room 725.",
+        "vi": "(C) Không, ở phòng 725."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 14,
+    "title": "TOEIC Test 2 - Part 2 - câu 14",
+    "audio": "audios/14_audio.mp3",
+    "file": "14_audio.mp3",
+    "items": [
+      {
+        "time": 2330,
+        "en": "There's a dental clinic on Main Street, isn't there?",
+        "vi": "Trên phố Main có một phòng khám nha khoa, đúng không?"
+      },
+      {
+        "time": 5950,
+        "en": "(A) Yes, it's very convenient.",
+        "vi": "(A) Đúng vậy, rất tiện."
+      },
+      {
+        "time": 9860,
+        "en": "(B) A toothbrush and toothpaste.",
+        "vi": "(B) Bàn chải và kem đánh răng."
+      },
+      {
+        "time": 13400,
+        "en": "(C) I'll have the main dish, thanks.",
+        "vi": "(C) Tôi sẽ dùng món chính, cảm ơn."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 15,
+    "title": "TOEIC Test 2 - Part 2 - câu 15",
+    "audio": "audios/15_audio.mp3",
+    "file": "15_audio.mp3",
+    "items": [
+      {
+        "time": 2360,
+        "en": "Where is the book reading going to take place?",
+        "vi": "Buổi đọc sách sẽ diễn ra ở đâu?"
+      },
+      {
+        "time": 5560,
+        "en": "(A) Sure—I can give you a tour later.",
+        "vi": "(A) Được, lát nữa tôi có thể dẫn bạn đi tham quan."
+      },
+      {
+        "time": 9640,
+        "en": "(B) At the library.",
+        "vi": "(B) Ở thư viện."
+      },
+      {
+        "time": 12370,
+        "en": "(C) It lasts a while.",
+        "vi": "(C) Nó kéo dài một lúc."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 16,
+    "title": "TOEIC Test 2 - Part 2 - câu 16",
+    "audio": "audios/16_audio.mp3",
+    "file": "16_audio.mp3",
+    "items": [
+      {
+        "time": 2410,
+        "en": "When's the bus going to be here?",
+        "vi": "Khi nào xe buýt đến?"
+      },
+      {
+        "time": 4930,
+        "en": "(A) A round-trip ticket.",
+        "vi": "(A) Một vé khứ hồi."
+      },
+      {
+        "time": 7940,
+        "en": "(B) Let's break for lunch.",
+        "vi": "(B) Chúng ta nghỉ ăn trưa đi."
+      },
+      {
+        "time": 11000,
+        "en": "(C) At 3:30 P.M.",
+        "vi": "(C) Lúc 3 giờ 30 chiều."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 17,
+    "title": "TOEIC Test 2 - Part 2 - câu 17",
+    "audio": "audios/17_audio.mp3",
+    "file": "17_audio.mp3",
+    "items": [
+      {
+        "time": 2580,
+        "en": "The estimated price for this car insurance is higher than we expected.",
+        "vi": "Giá bảo hiểm ô tô ước tính này cao hơn chúng tôi dự kiến."
+      },
+      {
+        "time": 7380,
+        "en": "(A) We'll check to see if there's a cheaper rate.",
+        "vi": "(A) Chúng tôi sẽ kiểm tra xem có mức phí rẻ hơn không."
+      },
+      {
+        "time": 11550,
+        "en": "(B) There's another filling station nearby.",
+        "vi": "(B) Gần đây có một trạm xăng khác."
+      },
+      {
+        "time": 15520,
+        "en": "(C) The parking garage on the corner.",
+        "vi": "(C) Nhà để xe ở góc phố."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 18,
+    "title": "TOEIC Test 2 - Part 2 - câu 18",
+    "audio": "audios/18_audio.mp3",
+    "file": "18_audio.mp3",
+    "items": [
+      {
+        "time": 2490,
+        "en": "Why haven't the renovations been completed yet?",
+        "vi": "Sao việc cải tạo vẫn chưa hoàn thành?"
+      },
+      {
+        "time": 5990,
+        "en": "(A) It's on the top shelf.",
+        "vi": "(A) Nó ở trên kệ cao nhất."
+      },
+      {
+        "time": 9040,
+        "en": "(B) Because some materials were delayed.",
+        "vi": "(B) Vì một số vật liệu bị giao trễ."
+      },
+      {
+        "time": 12680,
+        "en": "(C) Some guests haven't received an invitation.",
+        "vi": "(C) Một số khách chưa nhận được thiệp mời."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 19,
+    "title": "TOEIC Test 2 - Part 2 - câu 19",
+    "audio": "audios/19_audio.mp3",
+    "file": "19_audio.mp3",
+    "items": [
+      {
+        "time": 2390,
+        "en": "I'll give you my office number in case you have questions about the data.",
+        "vi": "Tôi sẽ cho bạn số văn phòng của tôi, phòng khi bạn có thắc mắc về dữ liệu."
+      },
+      {
+        "time": 6710,
+        "en": "(A) The theater is reserved for that date.",
+        "vi": "(A) Nhà hát đã được đặt vào ngày đó."
+      },
+      {
+        "time": 10410,
+        "en": "(B) The file cabinet needs to be moved.",
+        "vi": "(B) Cần phải chuyển tủ hồ sơ đi."
+      },
+      {
+        "time": 14400,
+        "en": "(C) Thanks—I appreciate that.",
+        "vi": "(C) Cảm ơn, bạn chu đáo quá."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 20,
+    "title": "TOEIC Test 2 - Part 2 - câu 20",
+    "audio": "audios/20_audio.mp3",
+    "file": "20_audio.mp3",
+    "items": [
+      {
+        "time": 2100,
+        "en": "Which parking area should we use?",
+        "vi": "Chúng ta nên đỗ xe ở khu nào?"
+      },
+      {
+        "time": 4930,
+        "en": "(A) The fee is fifteen dollars.",
+        "vi": "(A) Phí là 15 đô la."
+      },
+      {
+        "time": 8370,
+        "en": "(B) About a twenty-minute delay.",
+        "vi": "(B) Chậm khoảng 20 phút."
+      },
+      {
+        "time": 11880,
+        "en": "(C) The one by Smith's Pharmacy.",
+        "vi": "(C) Khu cạnh hiệu thuốc Smith."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 21,
+    "title": "TOEIC Test 2 - Part 2 - câu 21",
+    "audio": "audios/21_audio.mp3",
+    "file": "21_audio.mp3",
+    "items": [
+      {
+        "time": 2400,
+        "en": "Let's take a taxi to the airport.",
+        "vi": "Chúng ta đi taxi ra sân bay nhé."
+      },
+      {
+        "time": 5360,
+        "en": "(A) My seats are in section 21.",
+        "vi": "(A) Ghế của tôi ở khu 21."
+      },
+      {
+        "time": 9420,
+        "en": "(B) Sure, that will be the easiest.",
+        "vi": "(B) Được, như vậy là tiện nhất."
+      },
+      {
+        "time": 13290,
+        "en": "(C) The café is a few blocks away.",
+        "vi": "(C) Quán cà phê cách đây vài dãy nhà."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 22,
+    "title": "TOEIC Test 2 - Part 2 - câu 22",
+    "audio": "audios/22_audio.mp3",
+    "file": "22_audio.mp3",
+    "items": [
+      {
+        "time": 2490,
+        "en": "Our team training session was well attended, wasn't it?",
+        "vi": "Buổi đào tạo của nhóm mình có đông người dự nhỉ?"
+      },
+      {
+        "time": 6150,
+        "en": "(A) They were delivered yesterday.",
+        "vi": "(A) Chúng đã được giao hôm qua."
+      },
+      {
+        "time": 9310,
+        "en": "(B) No, just down the hall.",
+        "vi": "(B) Không, ngay cuối hành lang thôi."
+      },
+      {
+        "time": 12610,
+        "en": "(C) Actually, not everyone was there.",
+        "vi": "(C) Thật ra không phải ai cũng có mặt."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 23,
+    "title": "TOEIC Test 2 - Part 2 - câu 23",
+    "audio": "audios/23_audio.mp3",
+    "file": "23_audio.mp3",
+    "items": [
+      {
+        "time": 2520,
+        "en": "Why's the company discontinuing its newsletter?",
+        "vi": "Sao công ty lại ngừng phát hành bản tin?"
+      },
+      {
+        "time": 6240,
+        "en": "(A) Only the print version.",
+        "vi": "(A) Chỉ ngừng bản in thôi."
+      },
+      {
+        "time": 9350,
+        "en": "(B) Two to three times per week.",
+        "vi": "(B) Hai đến ba lần một tuần."
+      },
+      {
+        "time": 13090,
+        "en": "(C) How far is the main office building?",
+        "vi": "(C) Tòa văn phòng chính cách đây bao xa?"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 24,
+    "title": "TOEIC Test 2 - Part 2 - câu 24",
+    "audio": "audios/24_audio.mp3",
+    "file": "24_audio.mp3",
+    "items": [
+      {
+        "time": 2580,
+        "en": "Weren't you planning to take the afternoon off?",
+        "vi": "Chẳng phải bạn định nghỉ buổi chiều sao?"
+      },
+      {
+        "time": 5660,
+        "en": "(A) The clients wanted to meet today.",
+        "vi": "(A) Khách hàng muốn họp hôm nay."
+      },
+      {
+        "time": 9480,
+        "en": "(B) I took it off the middle shelf.",
+        "vi": "(B) Tôi lấy nó từ kệ giữa."
+      },
+      {
+        "time": 13040,
+        "en": "(C) He created a great project plan.",
+        "vi": "(C) Anh ấy đã lập một kế hoạch dự án rất hay."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 25,
+    "title": "TOEIC Test 2 - Part 2 - câu 25",
+    "audio": "audios/25_audio.mp3",
+    "file": "25_audio.mp3",
+    "items": [
+      {
+        "time": 2560,
+        "en": "Dr. Molina sees patients in her Middleville office.",
+        "vi": "Bác sĩ Molina khám bệnh ở phòng khám tại Middleville."
+      },
+      {
+        "time": 6510,
+        "en": "(A) The instructor was so patient with the students.",
+        "vi": "(A) Người hướng dẫn rất kiên nhẫn với học viên."
+      },
+      {
+        "time": 10800,
+        "en": "(B) Oh, that's only two kilometers from my house.",
+        "vi": "(B) Ồ, chỗ đó chỉ cách nhà tôi hai cây số."
+      },
+      {
+        "time": 15330,
+        "en": "(C) We have some digital thermometers in stock.",
+        "vi": "(C) Chúng tôi có sẵn một số nhiệt kế điện tử."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 26,
+    "title": "TOEIC Test 2 - Part 2 - câu 26",
+    "audio": "audios/26_audio.mp3",
+    "file": "26_audio.mp3",
+    "items": [
+      {
+        "time": 2580,
+        "en": "Who's going out for lunch?",
+        "vi": "Ai sẽ ra ngoài ăn trưa?"
+      },
+      {
+        "time": 4900,
+        "en": "(A) I enjoyed that book too.",
+        "vi": "(A) Tôi cũng thích cuốn sách đó."
+      },
+      {
+        "time": 8550,
+        "en": "(B) I'll be leaving work before then.",
+        "vi": "(B) Lúc đó tôi đã tan làm rồi."
+      },
+      {
+        "time": 12270,
+        "en": "(C) What are you doing this weekend?",
+        "vi": "(C) Cuối tuần này bạn làm gì?"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 27,
+    "title": "TOEIC Test 2 - Part 2 - câu 27",
+    "audio": "audios/27_audio.mp3",
+    "file": "27_audio.mp3",
+    "items": [
+      {
+        "time": 2590,
+        "en": "Do the tickets go on sale this week or next?",
+        "vi": "Vé mở bán tuần này hay tuần sau?"
+      },
+      {
+        "time": 6490,
+        "en": "(A) The cafeteria downstairs.",
+        "vi": "(A) Căng-tin ở tầng dưới."
+      },
+      {
+        "time": 9910,
+        "en": "(B) They're already sold out.",
+        "vi": "(B) Vé đã bán hết rồi."
+      },
+      {
+        "time": 13340,
+        "en": "(C) Sure, no problem.",
+        "vi": "(C) Được, không vấn đề gì."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 28,
+    "title": "TOEIC Test 2 - Part 2 - câu 28",
+    "audio": "audios/28_audio.mp3",
+    "file": "28_audio.mp3",
+    "items": [
+      {
+        "time": 2260,
+        "en": "When will you finish updating the sales data?",
+        "vi": "Khi nào bạn cập nhật xong dữ liệu bán hàng?"
+      },
+      {
+        "time": 5480,
+        "en": "(A) I'm waiting for information from one more store.",
+        "vi": "(A) Tôi đang chờ thông tin từ một cửa hàng nữa."
+      },
+      {
+        "time": 10070,
+        "en": "(B) In the top drawer.",
+        "vi": "(B) Trong ngăn kéo trên cùng."
+      },
+      {
+        "time": 13010,
+        "en": "(C) Sales increased by five percent.",
+        "vi": "(C) Doanh số tăng 5%."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 29,
+    "title": "TOEIC Test 2 - Part 2 - câu 29",
+    "audio": "audios/29_audio.mp3",
+    "file": "29_audio.mp3",
+    "items": [
+      {
+        "time": 2470,
+        "en": "Who's leading the planning session tomorrow?",
+        "vi": "Ngày mai ai chủ trì buổi họp lập kế hoạch?"
+      },
+      {
+        "time": 5560,
+        "en": "(A) Leadership strategies.",
+        "vi": "(A) Các chiến lược lãnh đạo."
+      },
+      {
+        "time": 8790,
+        "en": "(B) I'll be out of the office.",
+        "vi": "(B) Tôi sẽ không có ở văn phòng."
+      },
+      {
+        "time": 12130,
+        "en": "(C) Just a few hours.",
+        "vi": "(C) Chỉ vài tiếng thôi."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 30,
+    "title": "TOEIC Test 2 - Part 2 - câu 30",
+    "audio": "audios/30_audio.mp3",
+    "file": "30_audio.mp3",
+    "items": [
+      {
+        "time": 2080,
+        "en": "Aren't we meeting with the clients this evening?",
+        "vi": "Chẳng phải tối nay chúng ta gặp khách hàng sao?"
+      },
+      {
+        "time": 5220,
+        "en": "(A) No, it's on the opposite side.",
+        "vi": "(A) Không, nó ở phía đối diện."
+      },
+      {
+        "time": 9240,
+        "en": "(B) The television was fixed.",
+        "vi": "(B) Ti vi đã được sửa rồi."
+      },
+      {
+        "time": 12590,
+        "en": "(C) My flight to Japan leaves at six.",
+        "vi": "(C) Chuyến bay của tôi đi Nhật cất cánh lúc sáu giờ."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "pid": 31,
+    "title": "TOEIC Test 2 - Part 2 - câu 31",
+    "audio": "audios/31_audio.mp3",
+    "file": "31_audio.mp3",
+    "items": [
+      {
+        "time": 2490,
+        "en": "They invited me to the opening, didn't they?",
+        "vi": "Họ đã mời tôi dự lễ khai trương rồi, đúng không?"
+      },
+      {
+        "time": 5820,
+        "en": "(A) I plan to submit my application.",
+        "vi": "(A) Tôi định nộp đơn đăng ký."
+      },
+      {
+        "time": 9620,
+        "en": "(B) A membership fee.",
+        "vi": "(B) Phí hội viên."
+      },
+      {
+        "time": 12560,
+        "en": "(C) Check your inbox.",
+        "vi": "(C) Bạn kiểm tra hộp thư đến đi."
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 32,
+    "title": "TOEIC Test 2 - Part 3 - câu 32-34",
+    "audio": "audios/32-34_audio.mp3",
+    "file": "32-34_audio.mp3",
+    "items": [
+      {
+        "time": 6010,
+        "en": "How were your deliveries?",
+        "vi": "Việc giao hàng của anh thế nào?"
+      },
+      {
+        "time": 7910,
+        "en": "Not bad, except at that new residential building on South Street.",
+        "vi": "Cũng ổn, trừ tòa chung cư mới trên phố South."
+      },
+      {
+        "time": 12510,
+        "en": "I had to call them on my phone to come pick up their food.",
+        "vi": "Tôi phải dùng điện thoại gọi họ xuống lấy đồ ăn."
+      },
+      {
+        "time": 15930,
+        "en": "At first, I tried to call on the building intercom, but it's still broken.",
+        "vi": "Lúc đầu tôi thử gọi qua hệ thống liên lạc nội bộ của tòa nhà, nhưng nó vẫn hỏng."
+      },
+      {
+        "time": 20650,
+        "en": "You're not the first to say that.",
+        "vi": "Anh không phải người đầu tiên nói vậy đâu."
+      },
+      {
+        "time": 22580,
+        "en": "Last week, a customer called to complain that their food was cold by the time they found it.",
+        "vi": "Tuần trước có khách gọi đến phàn nàn rằng lúc họ tìm thấy thì đồ ăn đã nguội."
+      },
+      {
+        "time": 28130,
+        "en": "Maybe we just can't make deliveries there until the landlord fixes the intercom system.",
+        "vi": "Có lẽ chúng ta không thể giao hàng đến đó cho tới khi chủ nhà sửa hệ thống liên lạc."
+      },
+      {
+        "time": 33560,
+        "en": "I'm going to update the instructions on our mobile app telling customers to meet us at the building's front door.",
+        "vi": "Tôi sẽ cập nhật hướng dẫn trên ứng dụng di động, nhắc khách ra gặp chúng ta ở cửa trước tòa nhà."
+      },
+      {
+        "time": 39570,
+        "en": "Let's see if that helps.",
+        "vi": "Để xem như vậy có cải thiện không."
+      },
+      {
+        "time": 42900,
+        "en": "Number 32. What kind of work does the man do?",
+        "vi": "Câu 32. Người đàn ông làm công việc gì?"
+      },
+      {
+        "time": 55390,
+        "en": "Number 33. What has caused problems for the speakers' business?",
+        "vi": "Câu 33. Điều gì đã gây rắc rối cho việc kinh doanh của những người nói?"
+      },
+      {
+        "time": 68330,
+        "en": "Number 34. What will the woman update on a mobile application?",
+        "vi": "Câu 34. Người phụ nữ sẽ cập nhật gì trên ứng dụng di động?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 35,
+    "title": "TOEIC Test 2 - Part 3 - câu 35-37",
+    "audio": "audios/35-37_audio.mp3",
+    "file": "35-37_audio.mp3",
+    "items": [
+      {
+        "time": 6120,
+        "en": "We're getting close to the time of year when we need to begin planning our Theater in the Park series for the summer.",
+        "vi": "Sắp đến thời điểm trong năm chúng ta cần bắt đầu lên kế hoạch cho chuỗi chương trình Sân khấu trong Công viên mùa hè."
+      },
+      {
+        "time": 12120,
+        "en": "We have lots of decisions to make about shows, dates, and performers.",
+        "vi": "Chúng ta còn nhiều thứ phải quyết định về vở diễn, lịch diễn và diễn viên."
+      },
+      {
+        "time": 16580,
+        "en": "You're right.",
+        "vi": "Chị nói đúng."
+      },
+      {
+        "time": 17740,
+        "en": "I'll set up a meeting for this month.",
+        "vi": "Tôi sẽ sắp xếp một cuộc họp trong tháng này."
+      },
+      {
+        "time": 19900,
+        "en": "You know, I had an idea.",
+        "vi": "Này, tôi có một ý tưởng."
+      },
+      {
+        "time": 22230,
+        "en": "Why don't we invite community residents to volunteer to help with building sets, painting, and setting up the stage?",
+        "vi": "Sao chúng ta không mời cư dân địa phương tình nguyện giúp dựng cảnh, sơn vẽ và lắp đặt sân khấu?"
+      },
+      {
+        "time": 28280,
+        "en": "We could, but I don't know if we'll be able to use volunteers this year.",
+        "vi": "Cũng được, nhưng tôi không chắc năm nay chúng ta có thể dùng tình nguyện viên."
+      },
+      {
+        "time": 33070,
+        "en": "We'll need approval to start that kind of program.",
+        "vi": "Muốn khởi động chương trình kiểu đó thì cần được phê duyệt."
+      },
+      {
+        "time": 36020,
+        "en": "It'll take time.",
+        "vi": "Sẽ mất thời gian đấy."
+      },
+      {
+        "time": 37530,
+        "en": "Let's check into that for next year.",
+        "vi": "Để năm sau chúng ta xem xét việc đó."
+      },
+      {
+        "time": 41380,
+        "en": "Number 35. What industry do the speakers most likely work in?",
+        "vi": "Câu 35. Những người nói nhiều khả năng làm trong ngành nào?"
+      },
+      {
+        "time": 54750,
+        "en": "Number 36. What does the man suggest?",
+        "vi": "Câu 36. Người đàn ông đề xuất điều gì?"
+      },
+      {
+        "time": 66490,
+        "en": "Number 37. Why do the speakers need to wait?",
+        "vi": "Câu 37. Vì sao những người nói phải chờ?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 38,
+    "title": "TOEIC Test 2 - Part 3 - câu 38-40",
+    "audio": "audios/38-40_audio.mp3",
+    "file": "38-40_audio.mp3",
+    "items": [
+      {
+        "time": 5480,
+        "en": "Back to our podcast with special guest Kimberly Stuart, who's currently advising our city on business development projects.",
+        "vi": "Chúng ta trở lại với podcast cùng khách mời đặc biệt Kimberly Stuart, người hiện đang tư vấn cho thành phố về các dự án phát triển kinh doanh."
+      },
+      {
+        "time": 13220,
+        "en": "Before the break, we promised to address the decline of shopping downtown.",
+        "vi": "Trước giờ giải lao, chúng tôi đã hứa sẽ bàn về sự sụt giảm mua sắm ở trung tâm thành phố."
+      },
+      {
+        "time": 17950,
+        "en": "Yes—and it's been the worst at the kind of stores that sell unique items like antiques and jewelry.",
+        "vi": "Vâng, và tệ nhất là ở những cửa hàng bán mặt hàng độc đáo như đồ cổ và trang sức."
+      },
+      {
+        "time": 24360,
+        "en": "These items have always been purchased at brick-and-mortar stores but are now being purchased mostly online.",
+        "vi": "Những món này trước nay luôn được mua tại cửa hàng truyền thống, nhưng giờ chủ yếu được mua trực tuyến."
+      },
+      {
+        "time": 31280,
+        "en": "So, do those stores have a future?",
+        "vi": "Vậy những cửa hàng đó còn tương lai không?"
+      },
+      {
+        "time": 33710,
+        "en": "I think they do, especially if we make a point of organizing live community activities downtown, such as concerts or festivals.",
+        "vi": "Tôi nghĩ là còn, nhất là nếu chúng ta chú trọng tổ chức các hoạt động cộng đồng trực tiếp ở trung tâm, như hòa nhạc hay lễ hội."
+      },
+      {
+        "time": 42410,
+        "en": "When people walk around town, they are likely to browse at stores—and make purchases.",
+        "vi": "Khi người ta dạo quanh phố, họ thường sẽ ghé xem các cửa hàng, rồi mua sắm."
+      },
+      {
+        "time": 49570,
+        "en": "Number 38. Who is the woman?",
+        "vi": "Câu 38. Người phụ nữ là ai?"
+      },
+      {
+        "time": 60670,
+        "en": "Number 39. What does the woman say about online shopping?",
+        "vi": "Câu 39. Người phụ nữ nói gì về việc mua sắm trực tuyến?"
+      },
+      {
+        "time": 73630,
+        "en": "Number 40. What does the woman suggest doing?",
+        "vi": "Câu 40. Người phụ nữ đề xuất làm gì?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 41,
+    "title": "TOEIC Test 2 - Part 3 - câu 41-43",
+    "audio": "audios/41-43_audio.mp3",
+    "file": "41-43_audio.mp3",
+    "items": [
+      {
+        "time": 5830,
+        "en": "Our company has seen a huge spike in sales ever since it launched the rebate program for customers.",
+        "vi": "Doanh số công ty mình tăng vọt kể từ khi triển khai chương trình hoàn tiền cho khách hàng."
+      },
+      {
+        "time": 11560,
+        "en": "With the rebate, customers get money back.",
+        "vi": "Nhờ chương trình này, khách được hoàn lại tiền."
+      },
+      {
+        "time": 14360,
+        "en": "And they're telling their friends, increasing our sales.",
+        "vi": "Và họ kể với bạn bè, giúp doanh số của mình tăng thêm."
+      },
+      {
+        "time": 17330,
+        "en": "Yes.",
+        "vi": "Đúng vậy."
+      },
+      {
+        "time": 18360,
+        "en": "The rebate's been great for our company because now more homeowners have an incentive to install solar panels on their properties, since they're rewarded for the electricity their solar panels produce.",
+        "vi": "Chương trình hoàn tiền rất có lợi cho công ty, vì giờ nhiều chủ nhà hơn có động lực lắp pin mặt trời, do họ được thưởng cho lượng điện mà tấm pin tạo ra."
+      },
+      {
+        "time": 28780,
+        "en": "But our technicians can't keep up with the high demand.",
+        "vi": "Nhưng đội kỹ thuật viên không đáp ứng kịp nhu cầu lớn."
+      },
+      {
+        "time": 32080,
+        "en": "You're right.",
+        "vi": "Chị nói đúng."
+      },
+      {
+        "time": 33110,
+        "en": "I'm planning to hire more technicians.",
+        "vi": "Tôi đang định tuyển thêm kỹ thuật viên."
+      },
+      {
+        "time": 35390,
+        "en": "I've already received some résumés from potential candidates.",
+        "vi": "Tôi đã nhận được vài hồ sơ từ các ứng viên tiềm năng."
+      },
+      {
+        "time": 40550,
+        "en": "Number 41. Why have a company's sales increased?",
+        "vi": "Câu 41. Vì sao doanh số của công ty tăng?"
+      },
+      {
+        "time": 52870,
+        "en": "Number 42. What industry do the speakers most likely work in?",
+        "vi": "Câu 42. Những người nói nhiều khả năng làm trong ngành nào?"
+      },
+      {
+        "time": 65790,
+        "en": "Number 43. What does the man say he is planning to do?",
+        "vi": "Câu 43. Người đàn ông nói mình đang định làm gì?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 44,
+    "title": "TOEIC Test 2 - Part 3 - câu 44-46",
+    "audio": "audios/44-46_audio.mp3",
+    "file": "44-46_audio.mp3",
+    "items": [
+      {
+        "time": 6040,
+        "en": "Fernanda, I was just looking at the company calendar, and I noticed that the national electronics trade show is coming up soon.",
+        "vi": "Fernanda, tôi vừa xem lịch công ty và thấy triển lãm thương mại điện tử toàn quốc sắp diễn ra."
+      },
+      {
+        "time": 13520,
+        "en": "Oh, that's right!",
+        "vi": "Ồ, đúng rồi!"
+      },
+      {
+        "time": 15390,
+        "en": "It'll be a great opportunity for us to showcase the product that we've been developing—our new robotic vacuum cleaner.",
+        "vi": "Đây sẽ là cơ hội tuyệt vời để giới thiệu sản phẩm chúng ta đang phát triển: robot hút bụi mới."
+      },
+      {
+        "time": 21930,
+        "en": "We'll need to decide who we want to send to represent our company at the trade show.",
+        "vi": "Chúng ta cần quyết định cử ai đại diện công ty tại triển lãm."
+      },
+      {
+        "time": 26870,
+        "en": "Well, I know just the right person—Kavi.",
+        "vi": "Tôi biết đúng người rồi: Kavi."
+      },
+      {
+        "time": 30280,
+        "en": "Kavi does a good job of clearly explaining highly technical concepts in a way that everyone can understand.",
+        "vi": "Kavi rất giỏi giải thích rõ ràng những khái niệm kỹ thuật phức tạp sao cho ai cũng hiểu được."
+      },
+      {
+        "time": 38080,
+        "en": "Number 44. What upcoming event are the speakers discussing?",
+        "vi": "Câu 44. Những người nói đang bàn về sự kiện sắp tới nào?"
+      },
+      {
+        "time": 51030,
+        "en": "Number 45. What product has the speakers' company recently developed?",
+        "vi": "Câu 45. Công ty của những người nói gần đây đã phát triển sản phẩm gì?"
+      },
+      {
+        "time": 64550,
+        "en": "Number 46. Why does the woman recommend Kavi?",
+        "vi": "Câu 46. Vì sao người phụ nữ đề cử Kavi?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 47,
+    "title": "TOEIC Test 2 - Part 3 - câu 47-49",
+    "audio": "audios/47-49_audio.mp3",
+    "file": "47-49_audio.mp3",
+    "items": [
+      {
+        "time": 6090,
+        "en": "Dr. Fuentes, sorry to interrupt.",
+        "vi": "Bác sĩ Fuentes, xin lỗi đã làm phiền."
+      },
+      {
+        "time": 8310,
+        "en": "Do you have a minute?",
+        "vi": "Chị có rảnh một phút không?"
+      },
+      {
+        "time": 9490,
+        "en": "Yes.",
+        "vi": "Có."
+      },
+      {
+        "time": 10120,
+        "en": "My nine o'clock dental cleaning patient just canceled.",
+        "vi": "Bệnh nhân hẹn lấy cao răng lúc 9 giờ của tôi vừa hủy lịch."
+      },
+      {
+        "time": 13350,
+        "en": "I know you're looking for a new receptionist.",
+        "vi": "Tôi biết chị đang tìm lễ tân mới."
+      },
+      {
+        "time": 15770,
+        "en": "I'd like to recommend someone for the position.",
+        "vi": "Tôi muốn giới thiệu một người cho vị trí này."
+      },
+      {
+        "time": 18040,
+        "en": "Oh.",
+        "vi": "Ồ."
+      },
+      {
+        "time": 18690,
+        "en": "Who do you have in mind?",
+        "vi": "Anh đang nghĩ đến ai?"
+      },
+      {
+        "time": 20350,
+        "en": "Well, a former colleague of mine has just moved back to town.",
+        "vi": "Một đồng nghiệp cũ của tôi vừa chuyển về lại thị trấn."
+      },
+      {
+        "time": 24220,
+        "en": "Her name's Kelly Graham, and she has several years of experience.",
+        "vi": "Cô ấy tên là Kelly Graham và có vài năm kinh nghiệm."
+      },
+      {
+        "time": 28240,
+        "en": "OK.",
+        "vi": "Được."
+      },
+      {
+        "time": 29170,
+        "en": "Could you tell Kelly to send me her résumé?",
+        "vi": "Anh bảo Kelly gửi hồ sơ cho tôi được không?"
+      },
+      {
+        "time": 31550,
+        "en": "I'd be happy to look it over.",
+        "vi": "Tôi rất sẵn lòng xem qua."
+      },
+      {
+        "time": 35050,
+        "en": "Number 47. Where do the speakers most likely work?",
+        "vi": "Câu 47. Những người nói nhiều khả năng làm việc ở đâu?"
+      },
+      {
+        "time": 47520,
+        "en": "Number 48. What does the man tell the woman about?",
+        "vi": "Câu 48. Người đàn ông nói với người phụ nữ về điều gì?"
+      },
+      {
+        "time": 59690,
+        "en": "Number 49. Why will the man most likely contact Kelly Graham?",
+        "vi": "Câu 49. Vì sao người đàn ông nhiều khả năng sẽ liên hệ với Kelly Graham?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 50,
+    "title": "TOEIC Test 2 - Part 3 - câu 50-52",
+    "audio": "audios/50-52_audio.mp3",
+    "file": "50-52_audio.mp3",
+    "items": [
+      {
+        "time": 7060,
+        "en": "Ms. Gao?",
+        "vi": "Cô Gao phải không?"
+      },
+      {
+        "time": 8020,
+        "en": "I'm Hector, and this is my colleague Sergey.",
+        "vi": "Tôi là Hector, còn đây là đồng nghiệp của tôi, Sergey."
+      },
+      {
+        "time": 10670,
+        "en": "Thanks for meeting with us.",
+        "vi": "Cảm ơn cô đã dành thời gian gặp chúng tôi."
+      },
+      {
+        "time": 12230,
+        "en": "It's a pleasure to meet you both.",
+        "vi": "Rất vui được gặp cả hai anh."
+      },
+      {
+        "time": 14370,
+        "en": "How can I help you?",
+        "vi": "Tôi có thể giúp gì cho các anh?"
+      },
+      {
+        "time": 15830,
+        "en": "We're making some training videos for our client, FiveStar Industries.",
+        "vi": "Chúng tôi đang làm vài video đào tạo cho khách hàng của mình, công ty FiveStar Industries."
+      },
+      {
+        "time": 19980,
+        "en": "We found your advertisement in a trade publication.",
+        "vi": "Chúng tôi thấy quảng cáo của cô trên một ấn phẩm chuyên ngành."
+      },
+      {
+        "time": 23090,
+        "en": "We need someone to choose appropriate filming sites at FiveStar's factories, and it said you have lots of experience scouting for industrial locations.",
+        "vi": "Chúng tôi cần người chọn địa điểm quay phù hợp tại các nhà máy của FiveStar, và quảng cáo nói cô có nhiều kinh nghiệm tìm bối cảnh công nghiệp."
+      },
+      {
+        "time": 31870,
+        "en": "Sure.",
+        "vi": "Được thôi."
+      },
+      {
+        "time": 32650,
+        "en": "I'd want to start by touring their factories.",
+        "vi": "Tôi muốn bắt đầu bằng việc tham quan các nhà máy của họ."
+      },
+      {
+        "time": 35190,
+        "en": "Can you schedule a time for me to do that next week?",
+        "vi": "Các anh có thể xếp lịch để tôi đi vào tuần sau không?"
+      },
+      {
+        "time": 38130,
+        "en": "Yes, I'll call them today to arrange it.",
+        "vi": "Được, hôm nay tôi sẽ gọi cho họ để sắp xếp."
+      },
+      {
+        "time": 42730,
+        "en": "Number 50. What industry do the men work in?",
+        "vi": "Câu 50. Hai người đàn ông làm trong ngành nào?"
+      },
+      {
+        "time": 54480,
+        "en": "Number 51. How did the men learn about the woman?",
+        "vi": "Câu 51. Hai người đàn ông biết đến người phụ nữ bằng cách nào?"
+      },
+      {
+        "time": 66560,
+        "en": "Number 52. What does the woman want to do next week?",
+        "vi": "Câu 52. Người phụ nữ muốn làm gì vào tuần sau?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 53,
+    "title": "TOEIC Test 2 - Part 3 - câu 53-55",
+    "audio": "audios/53-55_audio.mp3",
+    "file": "53-55_audio.mp3",
+    "items": [
+      {
+        "time": 5980,
+        "en": "Our engineering firm has been asked to cut the corporate travel budget by twenty percent, but it won't be easy.",
+        "vi": "Công ty kỹ thuật của chúng ta được yêu cầu cắt giảm 20% ngân sách công tác, nhưng sẽ không dễ."
+      },
+      {
+        "time": 12490,
+        "en": "The engineering consultants have to travel to meet with clients.",
+        "vi": "Các kỹ sư tư vấn phải đi công tác để gặp khách hàng."
+      },
+      {
+        "time": 15900,
+        "en": "Right, and they often travel on short notice.",
+        "vi": "Đúng, và họ thường phải đi gấp."
+      },
+      {
+        "time": 18830,
+        "en": "Flight arrangements made at the last minute are expensive, especially for nonstop flights.",
+        "vi": "Đặt vé máy bay sát giờ rất đắt, nhất là chuyến bay thẳng."
+      },
+      {
+        "time": 23750,
+        "en": "It would be cheaper if they took connecting flights.",
+        "vi": "Nếu họ bay nối chuyến thì sẽ rẻ hơn."
+      },
+      {
+        "time": 26730,
+        "en": "Yes, but that can take a lot of time.",
+        "vi": "Ừ, nhưng như thế có thể mất nhiều thời gian."
+      },
+      {
+        "time": 29590,
+        "en": "True.",
+        "vi": "Đúng thật."
+      },
+      {
+        "time": 30680,
+        "en": "Maybe we can make up for the cost of the flights by economizing on hotels.",
+        "vi": "Có lẽ chúng ta có thể bù chi phí vé máy bay bằng cách tiết kiệm tiền khách sạn."
+      },
+      {
+        "time": 35570,
+        "en": "Let's look into that.",
+        "vi": "Ta xem xét phương án đó đi."
+      },
+      {
+        "time": 38770,
+        "en": "Number 53. What type of business do the speakers work for?",
+        "vi": "Câu 53. Những người nói làm cho loại hình doanh nghiệp nào?"
+      },
+      {
+        "time": 51630,
+        "en": "Number 54. Why does the man say, \"that can take a lot of time\"?",
+        "vi": "Câu 54. Vì sao người đàn ông nói \"như thế có thể mất nhiều thời gian\"?"
+      },
+      {
+        "time": 65390,
+        "en": "Number 55. What does the woman suggest?",
+        "vi": "Câu 55. Người phụ nữ đề xuất điều gì?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 56,
+    "title": "TOEIC Test 2 - Part 3 - câu 56-58",
+    "audio": "audios/56-58_audio.mp3",
+    "file": "56-58_audio.mp3",
+    "items": [
+      {
+        "time": 7140,
+        "en": "Thanks for meeting with us, Ms. Azuma.",
+        "vi": "Cảm ơn cô đã đến gặp chúng tôi, cô Azuma."
+      },
+      {
+        "time": 9390,
+        "en": "This is Scott Ajibade, one of our senior project managers.",
+        "vi": "Đây là Scott Ajibade, một trong các quản lý dự án cấp cao của chúng tôi."
+      },
+      {
+        "time": 13500,
+        "en": "I admire your work, Ms. Azuma.",
+        "vi": "Tôi rất ngưỡng mộ tác phẩm của cô, cô Azuma."
+      },
+      {
+        "time": 15910,
+        "en": "Thank you.",
+        "vi": "Cảm ơn anh."
+      },
+      {
+        "time": 17100,
+        "en": "I was surprised by your invitation.",
+        "vi": "Tôi khá bất ngờ khi nhận được lời mời của các anh."
+      },
+      {
+        "time": 19700,
+        "en": "I typically design jewelry, but your company's known for making computers and mobile phones.",
+        "vi": "Tôi thường thiết kế trang sức, còn công ty các anh lại nổi tiếng về sản xuất máy tính và điện thoại di động."
+      },
+      {
+        "time": 25290,
+        "en": "Scott's team is currently working on a smartwatch.",
+        "vi": "Nhóm của Scott hiện đang phát triển một chiếc đồng hồ thông minh."
+      },
+      {
+        "time": 28480,
+        "en": "But there's a lot of competition, as you know.",
+        "vi": "Nhưng như cô biết, cạnh tranh rất khốc liệt."
+      },
+      {
+        "time": 31110,
+        "en": "We're hoping you can create a fresh design that will help our product stand out.",
+        "vi": "Chúng tôi hy vọng cô có thể tạo ra một thiết kế mới mẻ giúp sản phẩm nổi bật."
+      },
+      {
+        "time": 35870,
+        "en": "Do you already have an idea of what the watch should look like, or are we starting from scratch?",
+        "vi": "Các anh đã có ý tưởng chiếc đồng hồ nên trông thế nào chưa, hay chúng ta bắt đầu từ con số không?"
+      },
+      {
+        "time": 41140,
+        "en": "I have some preliminary sketches we can look at, but none of them seem quite right.",
+        "vi": "Tôi có vài bản phác thảo sơ bộ để cùng xem, nhưng chưa bản nào thật sự ưng ý."
+      },
+      {
+        "time": 47870,
+        "en": "Number 56. What industry do the men most likely work in?",
+        "vi": "Câu 56. Hai người đàn ông nhiều khả năng làm trong ngành nào?"
+      },
+      {
+        "time": 60960,
+        "en": "Number 57. Why did the men request a meeting?",
+        "vi": "Câu 57. Vì sao hai người đàn ông đề nghị gặp mặt?"
+      },
+      {
+        "time": 73100,
+        "en": "Number 58. What will the speakers most likely do next?",
+        "vi": "Câu 58. Tiếp theo những người nói nhiều khả năng sẽ làm gì?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 59,
+    "title": "TOEIC Test 2 - Part 3 - câu 59-61",
+    "audio": "audios/59-61_audio.mp3",
+    "file": "59-61_audio.mp3",
+    "items": [
+      {
+        "time": 5990,
+        "en": "Hi.",
+        "vi": "Xin chào."
+      },
+      {
+        "time": 6740,
+        "en": "I'd like to purchase some new carpeting.",
+        "vi": "Tôi muốn mua thảm trải sàn mới."
+      },
+      {
+        "time": 9230,
+        "en": "It's for the waiting room at my hair salon.",
+        "vi": "Để trải ở phòng chờ tiệm làm tóc của tôi."
+      },
+      {
+        "time": 11980,
+        "en": "We have many different styles.",
+        "vi": "Chúng tôi có nhiều kiểu khác nhau."
+      },
+      {
+        "time": 14070,
+        "en": "Are you looking for something different?",
+        "vi": "Chị đang tìm loại gì khác với hiện tại phải không?"
+      },
+      {
+        "time": 16080,
+        "en": "Well, we get a lot of customers walking through, and our current carpeting is a light color.",
+        "vi": "Vâng, tiệm có rất nhiều khách qua lại, mà thảm hiện tại lại màu sáng."
+      },
+      {
+        "time": 23250,
+        "en": "No matter what color you get, all our carpets are durable and can take high amounts of foot traffic.",
+        "vi": "Dù chị chọn màu nào thì mọi loại thảm của chúng tôi đều bền và chịu được lượng người đi lại lớn."
+      },
+      {
+        "time": 29690,
+        "en": "For businesses like yours, I recommend placing a protective mat near the door.",
+        "vi": "Với cơ sở kinh doanh như của chị, tôi khuyên nên đặt một tấm lót bảo vệ gần cửa."
+      },
+      {
+        "time": 34940,
+        "en": "That's a good idea.",
+        "vi": "Ý hay đấy."
+      },
+      {
+        "time": 36390,
+        "en": "Also, I offer free cleaning services for a year for all purchases.",
+        "vi": "Ngoài ra, mọi đơn hàng đều được tôi vệ sinh thảm miễn phí trong một năm."
+      },
+      {
+        "time": 42920,
+        "en": "Number 59. What type of business does the woman work in?",
+        "vi": "Câu 59. Người phụ nữ làm trong loại hình kinh doanh nào?"
+      },
+      {
+        "time": 55630,
+        "en": "Number 60. Why does the woman say, \"our current carpeting is a light color\"?",
+        "vi": "Câu 60. Vì sao người phụ nữ nói \"thảm hiện tại của chúng tôi màu sáng\"?"
+      },
+      {
+        "time": 70300,
+        "en": "Number 61. What does the man's business offer?",
+        "vi": "Câu 61. Doanh nghiệp của người đàn ông cung cấp điều gì?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 62,
+    "title": "TOEIC Test 2 - Part 3 - câu 62-64",
+    "audio": "audios/62-64_audio.mp3",
+    "file": "62-64_audio.mp3",
+    "items": [
+      {
+        "time": 6910,
+        "en": "I really need this coffee break.",
+        "vi": "Tôi thật sự cần giờ nghỉ uống cà phê này."
+      },
+      {
+        "time": 9090,
+        "en": "My morning meeting with my client was really challenging.",
+        "vi": "Cuộc họp sáng nay với khách hàng thật sự căng."
+      },
+      {
+        "time": 13170,
+        "en": "What were you discussing?",
+        "vi": "Anh đã bàn về chuyện gì?"
+      },
+      {
+        "time": 14710,
+        "en": "The project schedule.",
+        "vi": "Tiến độ dự án."
+      },
+      {
+        "time": 16450,
+        "en": "They asked us to provide the prototype design to them three weeks earlier than originally planned.",
+        "vi": "Họ yêu cầu chúng ta giao bản thiết kế mẫu sớm hơn kế hoạch ban đầu ba tuần."
+      },
+      {
+        "time": 21800,
+        "en": "Well.",
+        "vi": "Chà."
+      },
+      {
+        "time": 22350,
+        "en": "Then today's cup is my treat.",
+        "vi": "Vậy ly hôm nay tôi mời."
+      },
+      {
+        "time": 24370,
+        "en": "Which one would you like?",
+        "vi": "Anh muốn uống loại nào?"
+      },
+      {
+        "time": 25810,
+        "en": "That's so nice of you!",
+        "vi": "Chị tốt quá!"
+      },
+      {
+        "time": 27480,
+        "en": "I'll go with the White Cloud Coffee.",
+        "vi": "Tôi chọn cà phê White Cloud."
+      },
+      {
+        "time": 30020,
+        "en": "I like a little milk in mine.",
+        "vi": "Tôi thích thêm chút sữa."
+      },
+      {
+        "time": 31810,
+        "en": "Good choice.",
+        "vi": "Chọn hay đấy."
+      },
+      {
+        "time": 32940,
+        "en": "So, I have some news to share with you.",
+        "vi": "À, tôi có tin muốn báo cho anh."
+      },
+      {
+        "time": 35480,
+        "en": "Did you hear about David?",
+        "vi": "Anh nghe chuyện David chưa?"
+      },
+      {
+        "time": 37070,
+        "en": "No, what's going on?",
+        "vi": "Chưa, có chuyện gì vậy?"
+      },
+      {
+        "time": 38820,
+        "en": "Apparently, he's planning to retire next month.",
+        "vi": "Nghe nói anh ấy định nghỉ hưu vào tháng tới."
+      },
+      {
+        "time": 43710,
+        "en": "Number 62. What did the man's client request?",
+        "vi": "Câu 62. Khách hàng của người đàn ông đã yêu cầu gì?"
+      },
+      {
+        "time": 55830,
+        "en": "Number 63. Look at the graphic. How much does the man's coffee cost?",
+        "vi": "Câu 63. Nhìn vào hình. Ly cà phê của người đàn ông giá bao nhiêu?"
+      },
+      {
+        "time": 73880,
+        "en": "Number 64. What does the woman say about David?",
+        "vi": "Câu 64. Người phụ nữ nói gì về David?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 65,
+    "title": "TOEIC Test 2 - Part 3 - câu 65-67",
+    "audio": "audios/65-67_audio.mp3",
+    "file": "65-67_audio.mp3",
+    "items": [
+      {
+        "time": 7010,
+        "en": "This is Bradley from Windows Galore.",
+        "vi": "Bradley ở công ty Windows Galore xin nghe."
+      },
+      {
+        "time": 8890,
+        "en": "How can I help you?",
+        "vi": "Tôi có thể giúp gì cho chị?"
+      },
+      {
+        "time": 10150,
+        "en": "Hello!",
+        "vi": "Xin chào!"
+      },
+      {
+        "time": 11090,
+        "en": "I'd like to have screens added to my windows at home.",
+        "vi": "Tôi muốn lắp thêm lưới chống côn trùng cho cửa sổ ở nhà."
+      },
+      {
+        "time": 14680,
+        "en": "I was wondering if you would be available to stop by and take a look.",
+        "vi": "Không biết anh có thể ghé qua xem được không."
+      },
+      {
+        "time": 18750,
+        "en": "I live at 42 West Third Street, by the way.",
+        "vi": "Nhân tiện, nhà tôi ở số 42 phố West Third."
+      },
+      {
+        "time": 22440,
+        "en": "OK—that's not far.",
+        "vi": "Vâng, cũng không xa."
+      },
+      {
+        "time": 24180,
+        "en": "Let me see.",
+        "vi": "Để tôi xem."
+      },
+      {
+        "time": 25360,
+        "en": "I could come any morning this week.",
+        "vi": "Tuần này tôi có thể đến vào bất kỳ buổi sáng nào."
+      },
+      {
+        "time": 27760,
+        "en": "How about in the afternoon?",
+        "vi": "Còn buổi chiều thì sao?"
+      },
+      {
+        "time": 29870,
+        "en": "Hmm.",
+        "vi": "Ừm."
+      },
+      {
+        "time": 30730,
+        "en": "I could reschedule my Tuesday afternoon appointment.",
+        "vi": "Tôi có thể dời lịch hẹn chiều thứ Ba."
+      },
+      {
+        "time": 33580,
+        "en": "I'll check and get back to you—I have your number now.",
+        "vi": "Tôi sẽ kiểm tra rồi báo lại chị, tôi có số của chị rồi."
+      },
+      {
+        "time": 36610,
+        "en": "And your name is?",
+        "vi": "Còn tên chị là gì?"
+      },
+      {
+        "time": 37670,
+        "en": "Hoffman—Claudia Hoffman.",
+        "vi": "Hoffman, Claudia Hoffman."
+      },
+      {
+        "time": 39750,
+        "en": "Thank you.",
+        "vi": "Cảm ơn anh."
+      },
+      {
+        "time": 40710,
+        "en": "Talk to you soon.",
+        "vi": "Hẹn sớm nói chuyện lại."
+      },
+      {
+        "time": 43570,
+        "en": "Number 65. What does the man most likely do?",
+        "vi": "Câu 65. Người đàn ông nhiều khả năng làm nghề gì?"
+      },
+      {
+        "time": 56240,
+        "en": "Number 66. What does the woman provide?",
+        "vi": "Câu 66. Người phụ nữ cung cấp thông tin gì?"
+      },
+      {
+        "time": 67960,
+        "en": "Number 67. Look at the graphic. Which appointment will the man try to reschedule?",
+        "vi": "Câu 67. Nhìn vào hình. Người đàn ông sẽ cố dời cuộc hẹn nào?"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "pid": 68,
+    "title": "TOEIC Test 2 - Part 3 - câu 68-70",
+    "audio": "audios/68-70_audio.mp3",
+    "file": "68-70_audio.mp3",
+    "items": [
+      {
+        "time": 6560,
+        "en": "Ms. Kwon, thank you for sending me to the upcoming robotics conference.",
+        "vi": "Cô Kwon, cảm ơn cô đã cử tôi đi dự hội nghị robot sắp tới."
+      },
+      {
+        "time": 10900,
+        "en": "I didn't expect an opportunity like this so soon after being hired here.",
+        "vi": "Tôi không ngờ mới vào làm mà đã có cơ hội như thế này."
+      },
+      {
+        "time": 14940,
+        "en": "It's important for you to be familiar with current robot designs.",
+        "vi": "Điều quan trọng là anh phải nắm được các thiết kế robot hiện nay."
+      },
+      {
+        "time": 19110,
+        "en": "There are always new trends and technologies coming out, and I want you to stay ahead of developments in our industry.",
+        "vi": "Luôn có những xu hướng và công nghệ mới, và tôi muốn anh đi trước các bước phát triển trong ngành."
+      },
+      {
+        "time": 25080,
+        "en": "I agree.",
+        "vi": "Tôi đồng ý."
+      },
+      {
+        "time": 26190,
+        "en": "Plus, it'll give me the chance to introduce myself to potential clients.",
+        "vi": "Hơn nữa, tôi sẽ có dịp tự giới thiệu với khách hàng tiềm năng."
+      },
+      {
+        "time": 30240,
+        "en": "Oh, about that: here's a handout I provide to all new hires.",
+        "vi": "À, nhắc đến chuyện đó: đây là tài liệu tôi phát cho mọi nhân viên mới."
+      },
+      {
+        "time": 34790,
+        "en": "It includes some helpful tips—especially this one.",
+        "vi": "Trong đó có vài mẹo hữu ích, nhất là mẹo này."
+      },
+      {
+        "time": 38100,
+        "en": "Do you have your business cards yet?",
+        "vi": "Anh đã có danh thiếp chưa?"
+      },
+      {
+        "time": 40200,
+        "en": "Hmm.",
+        "vi": "Ừm."
+      },
+      {
+        "time": 41040,
+        "en": "I haven't received them, but I'll call the printer today for an update.",
+        "vi": "Tôi chưa nhận được, nhưng hôm nay tôi sẽ gọi cho nhà in để hỏi tình hình."
+      },
+      {
+        "time": 46400,
+        "en": "Number 68. What industry do the speakers most likely work in?",
+        "vi": "Câu 68. Những người nói nhiều khả năng làm trong ngành nào?"
+      },
+      {
+        "time": 59350,
+        "en": "Number 69. Why does the woman want the man to attend a conference?",
+        "vi": "Câu 69. Vì sao người phụ nữ muốn người đàn ông dự hội nghị?"
+      },
+      {
+        "time": 72870,
+        "en": "Number 70. Look at the graphic. Which tip does the woman point out?",
+        "vi": "Câu 70. Nhìn vào hình. Người phụ nữ chỉ ra mẹo nào?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 71,
+    "title": "TOEIC Test 2 - Part 4 - câu 71-73",
+    "audio": "audios/71-73_audio.mp3",
+    "file": "71-73_audio.mp3",
+    "items": [
+      {
+        "time": 5710,
+        "en": "Crew, please stop working on that truck repair for a second.",
+        "vi": "Cả đội, tạm dừng tay sửa chiếc xe tải đó một lát."
+      },
+      {
+        "time": 9680,
+        "en": "Many of you complained about how slow and hard it is to use the car lift, so I purchased a new one and it was delivered this morning!",
+        "vi": "Nhiều người phàn nàn cầu nâng ô tô vừa chậm vừa khó dùng, nên tôi đã mua cái mới và nó được giao sáng nay!"
+      },
+      {
+        "time": 17900,
+        "en": "It can lift much heavier vehicles, and it's faster.",
+        "vi": "Nó nâng được xe nặng hơn nhiều và cũng nhanh hơn."
+      },
+      {
+        "time": 21720,
+        "en": "The only problem is we're missing the bottles of hydraulic fluid that were supposed to be included in the shipment.",
+        "vi": "Vấn đề duy nhất là thiếu mấy chai dầu thủy lực lẽ ra phải đi kèm lô hàng."
+      },
+      {
+        "time": 27740,
+        "en": "So, we're stuck using the old car lift for a few more days.",
+        "vi": "Vì vậy, chúng ta đành dùng cầu nâng cũ thêm vài ngày nữa."
+      },
+      {
+        "time": 31720,
+        "en": "Oh, and one more thing—when talking to customers, please remember to mention that we're now offering a discount on oil changes if they schedule a vehicle inspection with us.",
+        "vi": "À, còn một việc nữa: khi trao đổi với khách, nhớ nói rằng hiện chúng ta giảm giá thay dầu nếu họ đặt lịch kiểm tra xe."
+      },
+      {
+        "time": 43720,
+        "en": "Number 71. Where do the listeners most likely work?",
+        "vi": "Câu 71. Người nghe nhiều khả năng làm việc ở đâu?"
+      },
+      {
+        "time": 56200,
+        "en": "Number 72. What problem does the speaker mention?",
+        "vi": "Câu 72. Người nói đề cập đến vấn đề gì?"
+      },
+      {
+        "time": 68320,
+        "en": "Number 73. What should the listeners remind customers about?",
+        "vi": "Câu 73. Người nghe nên nhắc khách hàng về điều gì?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 74,
+    "title": "TOEIC Test 2 - Part 4 - câu 74-76",
+    "audio": "audios/74-76_audio.mp3",
+    "file": "74-76_audio.mp3",
+    "items": [
+      {
+        "time": 6720,
+        "en": "As you know, we've had an extremely successful fourth quarter selling desks and chairs to our corporate clients on the West Coast.",
+        "vi": "Như mọi người biết, quý bốn vừa qua chúng ta đã bán bàn ghế cho khách hàng doanh nghiệp ở Bờ Tây cực kỳ thành công."
+      },
+      {
+        "time": 14590,
+        "en": "In fact, we've done so well that we're planning to give ten percent of this month's profits to a local charity in December.",
+        "vi": "Thực tế, kết quả tốt đến mức chúng ta dự định trích 10% lợi nhuận tháng này cho một tổ chức từ thiện địa phương vào tháng 12."
+      },
+      {
+        "time": 21450,
+        "en": "They have a great reputation for teaching computer skills to children for free.",
+        "vi": "Họ rất có uy tín về việc dạy kỹ năng máy tính miễn phí cho trẻ em."
+      },
+      {
+        "time": 25910,
+        "en": "If you'd like to see a video clip of our CEO talking about this initiative, just visit our social media site.",
+        "vi": "Nếu muốn xem đoạn video tổng giám đốc nói về sáng kiến này, mọi người chỉ cần vào trang mạng xã hội của công ty."
+      },
+      {
+        "time": 34320,
+        "en": "Number 74. What does the company sell?",
+        "vi": "Câu 74. Công ty bán sản phẩm gì?"
+      },
+      {
+        "time": 46110,
+        "en": "Number 75. What does the speaker say will happen in December?",
+        "vi": "Câu 75. Người nói cho biết điều gì sẽ diễn ra vào tháng 12?"
+      },
+      {
+        "time": 59300,
+        "en": "Number 76. According to the speaker, what can the listeners find on a social media site?",
+        "vi": "Câu 76. Theo người nói, người nghe có thể tìm thấy gì trên trang mạng xã hội?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 77,
+    "title": "TOEIC Test 2 - Part 4 - câu 77-79",
+    "audio": "audios/77-79_audio.mp3",
+    "file": "77-79_audio.mp3",
+    "items": [
+      {
+        "time": 6100,
+        "en": "Welcome to Impact Unlocked, the podcast for businesses wanting to streamline their operations with new technology.",
+        "vi": "Chào mừng đến với Impact Unlocked, podcast dành cho các doanh nghiệp muốn tinh gọn hoạt động bằng công nghệ mới."
+      },
+      {
+        "time": 13410,
+        "en": "In today's episode, I'll talk about how to raise money by leveraging social media applications to get donations.",
+        "vi": "Trong tập hôm nay, tôi sẽ nói về cách gây quỹ bằng việc tận dụng các ứng dụng mạng xã hội để nhận quyên góp."
+      },
+      {
+        "time": 20800,
+        "en": "I could focus on specific applications, but these things are constantly changing.",
+        "vi": "Tôi có thể tập trung vào từng ứng dụng cụ thể, nhưng những thứ này thay đổi liên tục."
+      },
+      {
+        "time": 26540,
+        "en": "Instead, I'll speak generally about how these types of applications can help you connect with potential donors.",
+        "vi": "Thay vào đó, tôi sẽ nói chung về cách loại ứng dụng này giúp bạn kết nối với các nhà tài trợ tiềm năng."
+      },
+      {
+        "time": 33320,
+        "en": "Some organizations keep using the same familiar fund-raising strategies.",
+        "vi": "Một số tổ chức cứ dùng mãi những chiến lược gây quỹ quen thuộc."
+      },
+      {
+        "time": 37910,
+        "en": "I see this often, but it's important to also incorporate the latest approaches.",
+        "vi": "Tôi thấy điều này thường xuyên, nhưng việc kết hợp cả những cách tiếp cận mới nhất cũng rất quan trọng."
+      },
+      {
+        "time": 44570,
+        "en": "Number 77. What is the episode mainly about?",
+        "vi": "Câu 77. Tập podcast chủ yếu nói về điều gì?"
+      },
+      {
+        "time": 56890,
+        "en": "Number 78. What does the speaker mean when he says, \"these things are constantly changing\"?",
+        "vi": "Câu 78. Người nói có ý gì khi nói \"những thứ này thay đổi liên tục\"?"
+      },
+      {
+        "time": 72080,
+        "en": "Number 79. What does the speaker say is important for organizations to do?",
+        "vi": "Câu 79. Người nói cho rằng các tổ chức cần làm gì?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 80,
+    "title": "TOEIC Test 2 - Part 4 - câu 80-82",
+    "audio": "audios/80-82_audio.mp3",
+    "file": "80-82_audio.mp3",
+    "items": [
+      {
+        "time": 4990,
+        "en": "As the company president, I'm excited to share that we've sold a record number of home appliances for two years in a row, and I'd like to reward your hard work.",
+        "vi": "Với tư cách chủ tịch công ty, tôi rất vui được thông báo chúng ta đã bán được số lượng đồ gia dụng kỷ lục hai năm liên tiếp, và tôi muốn tưởng thưởng cho sự nỗ lực của các bạn."
+      },
+      {
+        "time": 15440,
+        "en": "First, everyone will be eligible for a one-time monetary bonus.",
+        "vi": "Thứ nhất, tất cả mọi người sẽ được nhận một khoản tiền thưởng một lần."
+      },
+      {
+        "time": 20180,
+        "en": "Your supervisor will speak with you about how it'll be calculated and when you'll receive it.",
+        "vi": "Cấp trên sẽ trao đổi với bạn về cách tính và thời điểm nhận thưởng."
+      },
+      {
+        "time": 26090,
+        "en": "Also, I'd like to offer more flexibility in your schedule, so all employees will be permitted to work remotely twice a week.",
+        "vi": "Ngoài ra, tôi muốn lịch làm việc linh hoạt hơn, nên mọi nhân viên sẽ được làm việc từ xa hai ngày mỗi tuần."
+      },
+      {
+        "time": 34780,
+        "en": "You'll just need to note those days on your calendar, so everyone knows where you are.",
+        "vi": "Bạn chỉ cần ghi những ngày đó vào lịch để mọi người biết bạn đang ở đâu."
+      },
+      {
+        "time": 41540,
+        "en": "Number 80. What does the speaker say the company sells?",
+        "vi": "Câu 80. Người nói cho biết công ty bán gì?"
+      },
+      {
+        "time": 53830,
+        "en": "Number 81. What will the listeners discuss with their supervisors?",
+        "vi": "Câu 81. Người nghe sẽ trao đổi điều gì với cấp trên?"
+      },
+      {
+        "time": 67100,
+        "en": "Number 82. How will the company offer more flexibility?",
+        "vi": "Câu 82. Công ty sẽ tăng sự linh hoạt bằng cách nào?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 83,
+    "title": "TOEIC Test 2 - Part 4 - câu 83-85",
+    "audio": "audios/83-85_audio.mp3",
+    "file": "83-85_audio.mp3",
+    "items": [
+      {
+        "time": 6430,
+        "en": "I called this meeting today because I wanted to talk about changes to how our company hires new employees.",
+        "vi": "Hôm nay tôi triệu tập cuộc họp này vì muốn trao đổi về những thay đổi trong cách công ty tuyển nhân viên mới."
+      },
+      {
+        "time": 12980,
+        "en": "It came to my attention that some people were confused when reading about these new hiring policies in the latest company newsletter.",
+        "vi": "Tôi được biết một số người bối rối khi đọc về các chính sách tuyển dụng mới này trong bản tin công ty gần nhất."
+      },
+      {
+        "time": 20400,
+        "en": "I posted a link in the meeting invitation to this information, and I asked you to bring your laptops so that you can follow along on your own screen.",
+        "vi": "Tôi đã gắn đường dẫn đến thông tin này trong thư mời họp, và đã dặn mọi người mang máy tính xách tay để theo dõi trên màn hình của mình."
+      },
+      {
+        "time": 29490,
+        "en": "After we review the policies, you can see Sumit in the back of the room if you'd like a printed copy.",
+        "vi": "Sau khi xem xong các chính sách, ai muốn có bản in thì gặp Sumit ở cuối phòng."
+      },
+      {
+        "time": 35770,
+        "en": "He has several of them.",
+        "vi": "Anh ấy có vài bản."
+      },
+      {
+        "time": 39040,
+        "en": "Number 83. What is the purpose of the meeting?",
+        "vi": "Câu 83. Mục đích của cuộc họp là gì?"
+      },
+      {
+        "time": 50910,
+        "en": "Number 84. What did the speaker ask the listeners to bring to the meeting?",
+        "vi": "Câu 84. Người nói đã yêu cầu người nghe mang gì đến cuộc họp?"
+      },
+      {
+        "time": 64350,
+        "en": "Number 85. Why might some of the listeners look for Sumit?",
+        "vi": "Câu 85. Vì sao một số người nghe có thể sẽ tìm Sumit?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 86,
+    "title": "TOEIC Test 2 - Part 4 - câu 86-88",
+    "audio": "audios/86-88_audio.mp3",
+    "file": "86-88_audio.mp3",
+    "items": [
+      {
+        "time": 6310,
+        "en": "As head of the product design team, I have the sales results from the last quarter, and they're disappointing.",
+        "vi": "Với vai trò trưởng nhóm thiết kế sản phẩm, tôi đang có kết quả bán hàng quý trước, và chúng thật đáng thất vọng."
+      },
+      {
+        "time": 13160,
+        "en": "It's clear that consumers are no longer interested in the types of toys and games we've been producing.",
+        "vi": "Rõ ràng người tiêu dùng không còn hứng thú với các loại đồ chơi và trò chơi chúng ta đang sản xuất."
+      },
+      {
+        "time": 18640,
+        "en": "My guess is that people are getting tired of noisy, blinking electronics.",
+        "vi": "Tôi đoán là mọi người đã chán đồ điện tử ồn ào, nhấp nháy."
+      },
+      {
+        "time": 23430,
+        "en": "We have a lot of work to do.",
+        "vi": "Chúng ta có rất nhiều việc phải làm."
+      },
+      {
+        "time": 25550,
+        "en": "There's a new trend toward outdoor toys and games, where people can be physically active.",
+        "vi": "Đang có xu hướng mới chuộng đồ chơi và trò chơi ngoài trời, nơi người ta được vận động."
+      },
+      {
+        "time": 31570,
+        "en": "I've already come up with some prototypes of new games.",
+        "vi": "Tôi đã làm sẵn vài mẫu thử cho các trò chơi mới."
+      },
+      {
+        "time": 34620,
+        "en": "I brought a few of them, and now I'll show you how they work.",
+        "vi": "Tôi có mang theo vài mẫu, và giờ tôi sẽ cho mọi người xem cách chơi."
+      },
+      {
+        "time": 39880,
+        "en": "Number 86. What did the speaker recently receive?",
+        "vi": "Câu 86. Người nói gần đây đã nhận được gì?"
+      },
+      {
+        "time": 52370,
+        "en": "Number 87. What does the speaker mean when he says, \"We have a lot of work to do\"?",
+        "vi": "Câu 87. Người nói có ý gì khi nói \"Chúng ta có rất nhiều việc phải làm\"?"
+      },
+      {
+        "time": 67240,
+        "en": "Number 88. What will the speaker do next?",
+        "vi": "Câu 88. Tiếp theo người nói sẽ làm gì?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 89,
+    "title": "TOEIC Test 2 - Part 4 - câu 89-91",
+    "audio": "audios/89-91_audio.mp3",
+    "file": "89-91_audio.mp3",
+    "items": [
+      {
+        "time": 5860,
+        "en": "Hello.",
+        "vi": "Xin chào."
+      },
+      {
+        "time": 6530,
+        "en": "You've reached Ji-Soo Yoon at the visitor center of the Pine Valley Nature Preserve.",
+        "vi": "Bạn đang gọi đến Ji-Soo Yoon tại trung tâm du khách của Khu bảo tồn thiên nhiên Pine Valley."
+      },
+      {
+        "time": 11410,
+        "en": "I am currently out of the office.",
+        "vi": "Hiện tôi không có ở văn phòng."
+      },
+      {
+        "time": 13660,
+        "en": "Please be aware that visitor access to the park will be limited during the month of March while our facilities are undergoing renovations.",
+        "vi": "Xin lưu ý rằng khách tham quan công viên sẽ bị hạn chế ra vào trong tháng Ba do cơ sở vật chất đang được cải tạo."
+      },
+      {
+        "time": 21790,
+        "en": "If you are calling for information about helping to maintain our hiking trails, please refer to the volunteer page on our Web site.",
+        "vi": "Nếu bạn gọi để hỏi về việc giúp bảo dưỡng các đường mòn đi bộ, vui lòng xem trang tình nguyện viên trên website của chúng tôi."
+      },
+      {
+        "time": 29870,
+        "en": "We welcome the assistance of motivated individuals.",
+        "vi": "Chúng tôi hoan nghênh sự hỗ trợ của những người nhiệt tình."
+      },
+      {
+        "time": 33390,
+        "en": "For all other inquiries, please leave a message after the tone.",
+        "vi": "Với mọi thắc mắc khác, vui lòng để lại lời nhắn sau tiếng bíp."
+      },
+      {
+        "time": 39020,
+        "en": "Number 89. Where does the speaker work?",
+        "vi": "Câu 89. Người nói làm việc ở đâu?"
+      },
+      {
+        "time": 50650,
+        "en": "Number 90. What will happen in March?",
+        "vi": "Câu 90. Điều gì sẽ xảy ra vào tháng Ba?"
+      },
+      {
+        "time": 61990,
+        "en": "Number 91. What does the speaker say can be found online?",
+        "vi": "Câu 91. Người nói cho biết có thể tìm thấy gì trên mạng?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 92,
+    "title": "TOEIC Test 2 - Part 4 - câu 92-94",
+    "audio": "audios/92-94_audio.mp3",
+    "file": "92-94_audio.mp3",
+    "items": [
+      {
+        "time": 5800,
+        "en": "Today, I'll be interviewing the owners of Salazar Olive Oil, one of the best in California for the past two decades.",
+        "vi": "Hôm nay, tôi sẽ phỏng vấn chủ của Salazar Olive Oil, một trong những thương hiệu dầu ô liu ngon nhất California suốt hai thập kỷ qua."
+      },
+      {
+        "time": 14300,
+        "en": "Now—if you're hearing about this olive oil for the first time, you're not alone.",
+        "vi": "Nếu đây là lần đầu bạn nghe về loại dầu ô liu này thì bạn không phải người duy nhất đâu."
+      },
+      {
+        "time": 19430,
+        "en": "The Salazar family has kept the operation small.",
+        "vi": "Gia đình Salazar vẫn giữ quy mô kinh doanh nhỏ."
+      },
+      {
+        "time": 23200,
+        "en": "I'm interested in discussing their business philosophy as well as their new project: an olive oil tasting class on their farm.",
+        "vi": "Tôi muốn trao đổi về triết lý kinh doanh cũng như dự án mới của họ: lớp nếm thử dầu ô liu tại nông trại."
+      },
+      {
+        "time": 30870,
+        "en": "You'll find out how to register during the interview so you can sign up!",
+        "vi": "Trong buổi phỏng vấn, bạn sẽ biết cách đăng ký để tham gia!"
+      },
+      {
+        "time": 36940,
+        "en": "Number 92. Who are today's guests on the podcast?",
+        "vi": "Câu 92. Khách mời của podcast hôm nay là ai?"
+      },
+      {
+        "time": 49510,
+        "en": "Number 93. Why does the speaker say, \"The Salazar family has kept the operation small\"?",
+        "vi": "Câu 93. Vì sao người nói bảo \"Gia đình Salazar vẫn giữ quy mô kinh doanh nhỏ\"?"
+      },
+      {
+        "time": 65000,
+        "en": "Number 94. What will the listeners be able to do after the podcast?",
+        "vi": "Câu 94. Sau podcast, người nghe có thể làm gì?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 95,
+    "title": "TOEIC Test 2 - Part 4 - câu 95-97",
+    "audio": "audios/95-97_audio.mp3",
+    "file": "95-97_audio.mp3",
+    "items": [
+      {
+        "time": 6450,
+        "en": "Welcome to the Abingdon Transit Station.",
+        "vi": "Chào mừng quý khách đến trạm trung chuyển Abingdon."
+      },
+      {
+        "time": 9270,
+        "en": "Please be advised that the Circle Route bus is not currently stopping at the station entrance because of some street resurfacing work.",
+        "vi": "Xin lưu ý, xe buýt tuyến Circle Route hiện không dừng ở lối vào trạm do đang thi công trải lại mặt đường."
+      },
+      {
+        "time": 16990,
+        "en": "A temporary bus stop has been set up around the corner in front of the post office.",
+        "vi": "Một điểm dừng tạm đã được bố trí ở góc phố, trước bưu điện."
+      },
+      {
+        "time": 21340,
+        "en": "Signs are posted directing you to the new stop.",
+        "vi": "Đã có biển chỉ dẫn quý khách đến điểm dừng mới."
+      },
+      {
+        "time": 24360,
+        "en": "Bus timetables will be affected by the change in the route.",
+        "vi": "Lịch chạy xe sẽ bị ảnh hưởng do đổi lộ trình."
+      },
+      {
+        "time": 27840,
+        "en": "Use the Abingdon Transit mobile phone app to view live updates for when the next bus is due.",
+        "vi": "Hãy dùng ứng dụng điện thoại Abingdon Transit để xem cập nhật trực tiếp giờ chuyến xe kế tiếp đến."
+      },
+      {
+        "time": 35170,
+        "en": "Number 95. According to the speaker, why was a transit route changed?",
+        "vi": "Câu 95. Theo người nói, vì sao một tuyến xe bị thay đổi?"
+      },
+      {
+        "time": 48790,
+        "en": "Number 96. Look at the graphic. Where will the listeners find a new bus stop?",
+        "vi": "Câu 96. Nhìn vào hình. Người nghe sẽ tìm thấy điểm dừng xe buýt mới ở đâu?"
+      },
+      {
+        "time": 67310,
+        "en": "Number 97. Why should the listeners check a mobile phone application?",
+        "vi": "Câu 97. Vì sao người nghe nên kiểm tra ứng dụng trên điện thoại?"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "pid": 98,
+    "title": "TOEIC Test 2 - Part 4 - câu 98-100",
+    "audio": "audios/98-100_audio.mp3",
+    "file": "98-100_audio.mp3",
+    "items": [
+      {
+        "time": 7110,
+        "en": "Hello, everyone!",
+        "vi": "Xin chào mọi người!"
+      },
+      {
+        "time": 8530,
+        "en": "We're happy to announce that the February continuing education workshops here at the community center were very successful.",
+        "vi": "Chúng tôi vui mừng thông báo các lớp bồi dưỡng thường xuyên tháng Hai tại trung tâm cộng đồng đã rất thành công."
+      },
+      {
+        "time": 15800,
+        "en": "Thank you for working so hard to make sure they ran smoothly.",
+        "vi": "Cảm ơn mọi người đã làm việc hết sức để các lớp diễn ra suôn sẻ."
+      },
+      {
+        "time": 19660,
+        "en": "Every workshop was completely full.",
+        "vi": "Lớp nào cũng kín chỗ."
+      },
+      {
+        "time": 22520,
+        "en": "In fact, we had to create a waiting list for the Monday night workshop.",
+        "vi": "Thậm chí, chúng ta phải lập danh sách chờ cho lớp tối thứ Hai."
+      },
+      {
+        "time": 26930,
+        "en": "Beginning in March, we'll offer that same workshop on Fridays.",
+        "vi": "Từ tháng Ba, chúng ta sẽ mở lớp đó thêm vào thứ Sáu."
+      },
+      {
+        "time": 31170,
+        "en": "Now, many participants complained about the lack of vending machines in the building.",
+        "vi": "Còn nữa, nhiều học viên phàn nàn tòa nhà thiếu máy bán hàng tự động."
+      },
+      {
+        "time": 36190,
+        "en": "Bianca will be contacting vending services next week to ask about pricing.",
+        "vi": "Tuần sau Bianca sẽ liên hệ các đơn vị cung cấp máy bán hàng để hỏi giá."
+      },
+      {
+        "time": 42810,
+        "en": "Number 98. Where does the speaker work?",
+        "vi": "Câu 98. Người nói làm việc ở đâu?"
+      },
+      {
+        "time": 54370,
+        "en": "Number 99. Look at the graphic. Which workshop will be offered on Fridays starting in March?",
+        "vi": "Câu 99. Nhìn vào hình. Lớp nào sẽ được mở vào thứ Sáu từ tháng Ba?"
+      },
+      {
+        "time": 74100,
+        "en": "Number 100. What will Bianca do next week?",
+        "vi": "Câu 100. Tuần sau Bianca sẽ làm gì?"
+      }
+    ]
+  }
+]
